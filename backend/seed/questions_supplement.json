@@ -1,0 +1,3137 @@
+[
+ {
+  "key": "supp-11-001",
+  "level": 11,
+  "category": "Aptitude",
+  "topic": "LCM & HCF",
+  "difficulty": "Medium",
+  "qtext": "What is the smallest number that is exactly divisible by 16, 24 and 36?",
+  "code": null,
+  "opts": [
+   "144",
+   "176",
+   "192",
+   "112"
+  ],
+  "correct_index": 0,
+  "explanation": "The smallest such number is the LCM of 16, 24 and 36, which is 144.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-002",
+  "level": 11,
+  "category": "Aptitude",
+  "topic": "Permutations",
+  "difficulty": "Medium",
+  "qtext": "In how many different ways can the letters of the word 'MISSISSIPPI' be arranged?",
+  "code": null,
+  "opts": [
+   "69300",
+   "34661",
+   "39916800",
+   "34650"
+  ],
+  "correct_index": 3,
+  "explanation": "The word has 11 letters with repeated letters (I×4, S×4, P×2), so divide 11! by the factorial of each repeat count. Answer: 34650.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-003",
+  "level": 11,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Medium",
+  "qtext": "Two trains of lengths 150 m and 200 m run in opposite directions at 90 km/h and 36 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "4 s",
+   "14 s",
+   "10 s",
+   "8 s"
+  ],
+  "correct_index": 2,
+  "explanation": "Relative speed = 90 + 36 = 126 km/h = 126 × 5/18 m/s. Distance = 150 + 200 = 350 m. Time = distance / speed = 10 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-004",
+  "level": 11,
+  "category": "Aptitude",
+  "topic": "Simple Interest",
+  "difficulty": "Medium",
+  "qtext": "At what rate of simple interest per annum will a sum of money triple itself in 8 years?",
+  "code": null,
+  "opts": [
+   "35%",
+   "25%",
+   "10%",
+   "40%"
+  ],
+  "correct_index": 1,
+  "explanation": "Tripling means interest = 2 × principal. 2P = P × r × 8 / 100, so r = 200 / 8 = 25%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-005",
+  "level": 11,
+  "category": "Aptitude",
+  "topic": "LCM & HCF",
+  "difficulty": "Medium",
+  "qtext": "What is the smallest number that is exactly divisible by 12, 18 and 24?",
+  "code": null,
+  "opts": [
+   "96",
+   "72",
+   "60",
+   "108"
+  ],
+  "correct_index": 1,
+  "explanation": "The smallest such number is the LCM of 12, 18 and 24, which is 72.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-006",
+  "level": 11,
+  "category": "Logical Reasoning",
+  "topic": "Coding-Decoding",
+  "difficulty": "Medium",
+  "qtext": "In a certain code every letter is replaced by the letter 2 places ahead of it in the alphabet. How is 'BRAIN' written in that code?",
+  "code": null,
+  "opts": [
+   "DTCKP",
+   "EUDLQ",
+   "CSBJO",
+   "ZPYGL"
+  ],
+  "correct_index": 0,
+  "explanation": "Shift each letter of BRAIN forward by 2: BD → RT → AC → IK → NP.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-007",
+  "level": 11,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Medium",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:10?",
+  "code": null,
+  "opts": [
+   "50°",
+   "65°",
+   "75°",
+   "70°"
+  ],
+  "correct_index": 1,
+  "explanation": "Angle = |30 × 4 - 5.5 × 10| = 65°, and the smaller angle between the hands is 65°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-008",
+  "level": 11,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Medium",
+  "qtext": "Find the next number in the series: 5, 7, 11, 17, 25, 35, ?",
+  "code": null,
+  "opts": [
+   "47",
+   "56",
+   "38",
+   "41"
+  ],
+  "correct_index": 0,
+  "explanation": "The differences are 2, 4, 6, 8, 10 — each difference grows by 2, so the next difference is 12 and the next term is 35 + 12 = 47.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-009",
+  "level": 11,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'javascript'\nprint(s[2:6:1].upper(), s[::-1][:3])",
+  "opts": [
+   "VASC tpi",
+   "VASC ipt",
+   "VASC TPI",
+   "ASC jav"
+  ],
+  "correct_index": 0,
+  "explanation": "s[2:6:1] takes characters from index 2 up to (but not including) 6 in steps of 1; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-010",
+  "level": 11,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['c', 'a', 'a', 'b', 'b', 'd', 'a', 'c', 'a']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "a 5 4",
+   "a 4 5",
+   "a 3 4",
+   "a 4 4"
+  ],
+  "correct_index": 3,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-011",
+  "level": 11,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Medium",
+  "qtext": "What will this JavaScript statement print?",
+  "code": "console.log([1, 2] + [3]);",
+  "opts": [
+   "number",
+   "1,23",
+   "0",
+   "NaN"
+  ],
+  "correct_index": 1,
+  "explanation": "Arrays become strings: '1,2' + '3'. Evaluating [1, 2] + [3] gives 1,23.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-012",
+  "level": 11,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Gita, Ops, 50); (Farid, HR, 65); (Esha, HR, 40); (Dev, IT, 65); (Ben, Ops, 70); (Asha, HR, 45); (Cara, Ops, 65).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT dept, SUM(salary) FROM employees WHERE salary > 100 GROUP BY dept ORDER BY dept;",
+  "opts": [
+   "3",
+   "(no rows)",
+   "2",
+   "1"
+  ],
+  "correct_index": 1,
+  "explanation": "WHERE removes rows with salary <= 100 BEFORE grouping, then SUM adds the remaining values in each group. Result: (no rows).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-013",
+  "level": 11,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Lal, BE, 70); (Om, BCA, 65); (Ira, BCA, 70); (Mona, BCA, 85); (Kim, BCA, 70); (Nia, BCA, 85); (Jay, BE, 80).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, COUNT(*) FROM students GROUP BY course HAVING COUNT(*) >= 2 ORDER BY course;",
+  "opts": [
+   "BCA,5",
+   "BCA,5; BE,2",
+   "BCA,6; BE,3",
+   "BCA,8; BE,5"
+  ],
+  "correct_index": 1,
+  "explanation": "GROUP BY collapses rows by course, COUNT(*) counts rows in each group and HAVING filters the groups (not individual rows). Result: BCA,5; BE,2.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-014",
+  "level": 11,
+  "category": "Web Development",
+  "topic": "HTML",
+  "difficulty": "Medium",
+  "qtext": "Which attribute makes an <img> accessible to screen-reader users?",
+  "code": null,
+  "opts": [
+   "title",
+   "alt",
+   "src",
+   "role=\"img\""
+  ],
+  "correct_index": 1,
+  "explanation": "alt provides the text alternative that is read aloud (or shown when the image fails to load).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-11-015",
+  "level": 11,
+  "category": "Web Development",
+  "topic": "HTML",
+  "difficulty": "Medium",
+  "qtext": "Which HTML element is the most appropriate for the main navigation links of a page?",
+  "code": null,
+  "opts": [
+   "<menu>",
+   "<section>",
+   "<aside>",
+   "<nav>"
+  ],
+  "correct_index": 3,
+  "explanation": "<nav> is the semantic element for major navigation blocks and helps assistive technology and SEO.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-001",
+  "level": 12,
+  "category": "Aptitude",
+  "topic": "Compound Interest",
+  "difficulty": "Medium",
+  "qtext": "What is the compound interest on ₹20000 at 20% per annum, compounded annually, for 2 years?",
+  "code": null,
+  "opts": [
+   "₹9200",
+   "₹8800",
+   "₹8600",
+   "₹8000"
+  ],
+  "correct_index": 1,
+  "explanation": "Amount = 20000 × (1 + 20/100)² = ₹28800. Compound interest = 28800 - 20000 = ₹8800 (simple interest would be only ₹8000).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-002",
+  "level": 12,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Medium",
+  "qtext": "An article is marked at ₹2000. A shopkeeper allows successive discounts of 30% and 10%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹1200",
+   "₹1260",
+   "₹1210",
+   "₹1300"
+  ],
+  "correct_index": 1,
+  "explanation": "After the first discount: 2000 × 70/100 = ₹1400. After the second: that × 90/100 = ₹1260. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-003",
+  "level": 12,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Medium",
+  "qtext": "Two trains of lengths 180 m and 100 m run in opposite directions at 36 km/h and 36 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "18 s",
+   "10 s",
+   "14 s",
+   "12 s"
+  ],
+  "correct_index": 2,
+  "explanation": "Relative speed = 36 + 36 = 72 km/h = 72 × 5/18 m/s. Distance = 180 + 100 = 280 m. Time = distance / speed = 14 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-004",
+  "level": 12,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Medium",
+  "qtext": "An article is marked at ₹4000. A shopkeeper allows successive discounts of 20% and 5%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹3120",
+   "₹3040",
+   "₹3000",
+   "₹2940"
+  ],
+  "correct_index": 1,
+  "explanation": "After the first discount: 4000 × 80/100 = ₹3200. After the second: that × 95/100 = ₹3040. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-005",
+  "level": 12,
+  "category": "Aptitude",
+  "topic": "Permutations",
+  "difficulty": "Medium",
+  "qtext": "In how many different ways can the letters of the word 'BANANA' be arranged?",
+  "code": null,
+  "opts": [
+   "66",
+   "60",
+   "120",
+   "720"
+  ],
+  "correct_index": 1,
+  "explanation": "The word has 6 letters with repeated letters (A×3, N×2), so divide 6! by the factorial of each repeat count. Answer: 60.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-006",
+  "level": 12,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Medium",
+  "qtext": "If 1 January 2027 is a Friday, on which day of the week does 10 August 2027 fall?",
+  "code": null,
+  "opts": [
+   "Saturday",
+   "Friday",
+   "Tuesday",
+   "Sunday"
+  ],
+  "correct_index": 2,
+  "explanation": "There are 221 days between the two dates. 221 mod 7 = 4, so move 4 day(s) ahead of Friday to reach Tuesday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-007",
+  "level": 12,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Medium",
+  "qtext": "Find the next number in the series: 6, 56, 11, 49, 16, 42, 21, 35, ?",
+  "code": null,
+  "opts": [
+   "26",
+   "32",
+   "30",
+   "24"
+  ],
+  "correct_index": 0,
+  "explanation": "This is two interleaved series. Terms in odd positions go up by 5 (6, 11…) and terms in even positions go down by 7. The next term is in an odd position: 21 + 5 = 26.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-008",
+  "level": 12,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Medium",
+  "qtext": "Find the next number in the series: 2, 5, 11, 23, 47, ?",
+  "code": null,
+  "opts": [
+   "102",
+   "95",
+   "81",
+   "74"
+  ],
+  "correct_index": 1,
+  "explanation": "Each term = previous term × 2 + 1. So the next term is 47 × 2 + 1 = 95.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-009",
+  "level": 12,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['a', 'c', 'd', 'a', 'b', 'c', 'b', 'd', 'd', 'a']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "a 4 4",
+   "a 2 4",
+   "a 3 3",
+   "a 3 4"
+  ],
+  "correct_index": 3,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-010",
+  "level": 12,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "def add(x, acc=[]):\n    acc.append(x)\n    return acc\n\nprint(add(2), add(5), add(6, []))",
+  "opts": [
+   "[2] [5] [2, 6]",
+   "[2] [5] [6]",
+   "[2] [2, 5] [2, 6]",
+   "[2, 5] [2, 5] [6]"
+  ],
+  "correct_index": 3,
+  "explanation": "The default list is created once and shared between calls. The first two calls therefore append to the same list; the third call passes a fresh list.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-011",
+  "level": 12,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Medium",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [2, 6, 1, 7, 6, 1];\nconst r = xs.filter(x => x > 3).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "19 6",
+   "38 5",
+   "38 6",
+   "40 6"
+  ],
+  "correct_index": 2,
+  "explanation": "filter keeps elements greater than 3, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-012",
+  "level": 12,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Meera, Pune, 275); (Raj, Delhi, 260); (Zoya, Pune, 235); (Raj, Pune, 215); (Meera, Goa, 105); (Kunal, Delhi, 365); (Zoya, Goa, 355).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT city, COUNT(*) FROM orders GROUP BY city HAVING COUNT(*) >= 2 ORDER BY city;",
+  "opts": [
+   "Delhi,2; Goa,2",
+   "Pune,3",
+   "Delhi,3; Goa,3; Pune,4",
+   "Delhi,2; Goa,2; Pune,3"
+  ],
+  "correct_index": 3,
+  "explanation": "GROUP BY collapses rows by city, COUNT(*) counts rows in each group and HAVING filters the groups (not individual rows). Result: Delhi,2; Goa,2; Pune,3.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-013",
+  "level": 12,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Zoya, Delhi, 285); (Zoya, Pune, 295); (Raj, Delhi, 195); (Raj, Pune, 390); (Kunal, Delhi, 180); (Meera, Goa, 55); (Meera, Pune, 210).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT city, SUM(amount) FROM orders WHERE amount > 60 GROUP BY city ORDER BY city;",
+  "opts": [
+   "Delhi,660; Pune,895",
+   "Delhi,285; Pune,390",
+   "Delhi,661; Pune,896",
+   "Delhi,660"
+  ],
+  "correct_index": 0,
+  "explanation": "WHERE removes rows with amount <= 60 BEFORE grouping, then SUM adds the remaining values in each group. Result: Delhi,660; Pune,895.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-014",
+  "level": 12,
+  "category": "Web Development",
+  "topic": "Security",
+  "difficulty": "Medium",
+  "qtext": "What is the purpose of a CSRF token?",
+  "code": null,
+  "opts": [
+   "To speed up page loads",
+   "To block SQL injection",
+   "To make sure a state-changing request really came from the site's own page",
+   "To encrypt the user's password"
+  ],
+  "correct_index": 2,
+  "explanation": "The server-issued token cannot be guessed by another website, so forged cross-site requests are rejected.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-12-015",
+  "level": 12,
+  "category": "Programming",
+  "topic": "Git",
+  "difficulty": "Medium",
+  "qtext": "Which Git command creates a new branch AND switches to it?",
+  "code": null,
+  "opts": [
+   "git branch feature",
+   "git checkout -b feature",
+   "git switch feature",
+   "git merge feature"
+  ],
+  "correct_index": 1,
+  "explanation": "`git checkout -b name` creates and switches (`git switch -c name` is the modern equivalent).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-001",
+  "level": 13,
+  "category": "Aptitude",
+  "topic": "Compound Interest",
+  "difficulty": "Medium",
+  "qtext": "What is the compound interest on ₹20000 at 5% per annum, compounded annually, for 2 years?",
+  "code": null,
+  "opts": [
+   "₹2000",
+   "₹1850",
+   "₹2050",
+   "₹2450"
+  ],
+  "correct_index": 2,
+  "explanation": "Amount = 20000 × (1 + 5/100)² = ₹22050. Compound interest = 22050 - 20000 = ₹2050 (simple interest would be only ₹2000).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-002",
+  "level": 13,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Medium",
+  "qtext": "A 30-litre mixture contains milk and water in the ratio 4:1. How many litres of water must be added to make the ratio 4:2?",
+  "code": null,
+  "opts": [
+   "12 litres",
+   "2 litres",
+   "10 litres",
+   "6 litres"
+  ],
+  "correct_index": 3,
+  "explanation": "Milk = 24 L, water = 6 L. For ratio 4:2 the water must be 24 × 2 / 4 = 12 L, so add 6 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-003",
+  "level": 13,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Medium",
+  "qtext": "Two trains of lengths 180 m and 300 m run in opposite directions at 90 km/h and 54 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "12 s",
+   "14 s",
+   "6 s",
+   "10 s"
+  ],
+  "correct_index": 0,
+  "explanation": "Relative speed = 90 + 54 = 144 km/h = 144 × 5/18 m/s. Distance = 180 + 300 = 480 m. Time = distance / speed = 12 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-004",
+  "level": 13,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Medium",
+  "qtext": "A 36-litre mixture contains milk and water in the ratio 5:1. How many litres of water must be added to make the ratio 5:2?",
+  "code": null,
+  "opts": [
+   "10 litres",
+   "8 litres",
+   "6 litres",
+   "14 litres"
+  ],
+  "correct_index": 2,
+  "explanation": "Milk = 30 L, water = 6 L. For ratio 5:2 the water must be 30 × 2 / 5 = 12 L, so add 6 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-005",
+  "level": 13,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Medium",
+  "qtext": "An article is marked at ₹4000. A shopkeeper allows successive discounts of 10% and 10%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹3240",
+   "₹3140",
+   "₹3320",
+   "₹3200"
+  ],
+  "correct_index": 0,
+  "explanation": "After the first discount: 4000 × 90/100 = ₹3600. After the second: that × 90/100 = ₹3240. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-006",
+  "level": 13,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Medium",
+  "qtext": "If 1 January 2028 is a Saturday, on which day of the week does 21 May 2028 fall?",
+  "code": null,
+  "opts": [
+   "Saturday",
+   "Sunday",
+   "Thursday",
+   "Friday"
+  ],
+  "correct_index": 1,
+  "explanation": "There are 141 days between the two dates. 141 mod 7 = 1, so move 1 day(s) ahead of Saturday to reach Sunday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-007",
+  "level": 13,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Medium",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:45?",
+  "code": null,
+  "opts": [
+   "92.5°",
+   "82.5°",
+   "87.5°",
+   "97.5°"
+  ],
+  "correct_index": 3,
+  "explanation": "Angle = |30 × 5 - 5.5 × 45| = 97.5°, and the smaller angle between the hands is 97.5°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-008",
+  "level": 13,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Medium",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:50?",
+  "code": null,
+  "opts": [
+   "170°",
+   "160°",
+   "175°",
+   "185°"
+  ],
+  "correct_index": 2,
+  "explanation": "Angle = |30 × 3 - 5.5 × 50| = 185°, and the smaller angle between the hands is 175°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-009",
+  "level": 13,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "data = [1, 6, 6, 2, 3, 7]\nresult = [x * 3 for x in data if x % 2 == 1 and x > 4]\nprint(sum(result), len(result))",
+  "opts": [
+   "42 1",
+   "21 1",
+   "24 1",
+   "18 0"
+  ],
+  "correct_index": 1,
+  "explanation": "The comprehension keeps odd numbers greater than 4, multiplies each by 3, and the program prints the sum and the count of the kept items: 21 1.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-010",
+  "level": 13,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Medium",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['a', 'b', 'b', 'b', 'd', 'c', 'c']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "b 3 4",
+   "b 3 5",
+   "b 2 4",
+   "b 4 4"
+  ],
+  "correct_index": 0,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-011",
+  "level": 13,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Medium",
+  "qtext": "What will this JavaScript program print?",
+  "code": "function make(start, step) {\n  let n = start;\n  return () => (n += step);\n}\nconst c1 = make(1, 4);\nconst c2 = make(1, 1);\nc1(); c2();\nconsole.log(c1() + c2());",
+  "opts": [
+   "13",
+   "12",
+   "11",
+   "16"
+  ],
+  "correct_index": 1,
+  "explanation": "Each call to make() creates its own private variable n, so c1 and c2 do not interfere. Run the calls in order and add the last two results.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-012",
+  "level": 13,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Nia, BCA, 85); (Ira, BCA, 85); (Jay, BE, 70); (Mona, BE, 80); (Kim, BCA, 80); (Lal, BCA, 90); (Om, BE, 60).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, SUM(marks) FROM students WHERE marks > 60 GROUP BY course ORDER BY course;",
+  "opts": [
+   "BCA,340; BE,150",
+   "BCA,340",
+   "BCA,90; BE,80",
+   "BCA,341; BE,151"
+  ],
+  "correct_index": 0,
+  "explanation": "WHERE removes rows with marks <= 60 BEFORE grouping, then SUM adds the remaining values in each group. Result: BCA,340; BE,150.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-013",
+  "level": 13,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Medium",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Kim, BCA, 85); (Jay, BCA, 50); (Mona, BSc, 70); (Lal, BE, 85); (Om, BSc, 55); (Ira, BE, 85); (Nia, BE, 50).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, MAX(marks) FROM students GROUP BY course ORDER BY MAX(marks) DESC LIMIT 1;",
+  "opts": [
+   "(no rows)",
+   "BE,86",
+   "BE,85",
+   "BSc,70"
+  ],
+  "correct_index": 2,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: BE,85.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-014",
+  "level": 13,
+  "category": "Web Development",
+  "topic": "CSS",
+  "difficulty": "Medium",
+  "qtext": "Which declaration turns an element into a flex container?",
+  "code": null,
+  "opts": [
+   "flex: container;",
+   "layout: flex;",
+   "position: flex;",
+   "display: flex;"
+  ],
+  "correct_index": 3,
+  "explanation": "display: flex makes the element a flex container and its children flex items.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-13-015",
+  "level": 13,
+  "category": "Programming",
+  "topic": "Memory",
+  "difficulty": "Medium",
+  "qtext": "Which problem is caused by a recursive function that has no base case?",
+  "code": null,
+  "opts": [
+   "Memory leak on the heap only",
+   "Stack overflow",
+   "Buffer underflow",
+   "Deadlock"
+  ],
+  "correct_index": 1,
+  "explanation": "Every call adds a stack frame; without a base case the call stack is exhausted.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-001",
+  "level": 14,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 45 days and B can finish it in 90 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "26 days",
+   "30 days",
+   "34 days",
+   "28 days"
+  ],
+  "correct_index": 1,
+  "explanation": "Together they do 1/45 + 1/90 of the job per day. Time = (45 × 90) / (45 + 90) = 4050 / 135 = 30 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-002",
+  "level": 14,
+  "category": "Aptitude",
+  "topic": "Ratio & Proportion",
+  "difficulty": "Hard",
+  "qtext": "₹1500 is divided among three people in the ratio 2:5:3. What is the largest share?",
+  "code": null,
+  "opts": [
+   "₹600",
+   "₹900",
+   "₹750",
+   "₹300"
+  ],
+  "correct_index": 2,
+  "explanation": "Sum of ratio parts = 10. One part = 1500 / 10 = ₹150. Largest share = 5 × 150 = ₹750.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-003",
+  "level": 14,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 47 years and the difference is 11 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "31 years",
+   "33 years",
+   "29 years",
+   "27 years"
+  ],
+  "correct_index": 2,
+  "explanation": "Mother = (sum + difference) / 2 = (47 + 11) / 2 = 29 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-004",
+  "level": 14,
+  "category": "Aptitude",
+  "topic": "LCM & HCF",
+  "difficulty": "Hard",
+  "qtext": "What is the smallest number that is exactly divisible by 6, 8 and 15?",
+  "code": null,
+  "opts": [
+   "108",
+   "120",
+   "132",
+   "126"
+  ],
+  "correct_index": 1,
+  "explanation": "The smallest such number is the LCM of 6, 8 and 15, which is 120.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-005",
+  "level": 14,
+  "category": "Aptitude",
+  "topic": "LCM & HCF",
+  "difficulty": "Hard",
+  "qtext": "What is the smallest number that is exactly divisible by 9, 12 and 20?",
+  "code": null,
+  "opts": [
+   "180",
+   "198",
+   "153",
+   "207"
+  ],
+  "correct_index": 0,
+  "explanation": "The smallest such number is the LCM of 9, 12 and 20, which is 180.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-006",
+  "level": 14,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Hard",
+  "qtext": "If 1 January 2026 is a Thursday, on which day of the week does 17 March 2026 fall?",
+  "code": null,
+  "opts": [
+   "Friday",
+   "Monday",
+   "Tuesday",
+   "Sunday"
+  ],
+  "correct_index": 2,
+  "explanation": "There are 75 days between the two dates. 75 mod 7 = 5, so move 5 day(s) ahead of Thursday to reach Tuesday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-007",
+  "level": 14,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Hard",
+  "qtext": "If 1 January 2027 is a Friday, on which day of the week does 17 March 2027 fall?",
+  "code": null,
+  "opts": [
+   "Thursday",
+   "Saturday",
+   "Wednesday",
+   "Sunday"
+  ],
+  "correct_index": 2,
+  "explanation": "There are 75 days between the two dates. 75 mod 7 = 5, so move 5 day(s) ahead of Friday to reach Wednesday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-008",
+  "level": 14,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 1, 3, 7, 15, 31, ?",
+  "code": null,
+  "opts": [
+   "53",
+   "78",
+   "58",
+   "63"
+  ],
+  "correct_index": 3,
+  "explanation": "Each term = previous term × 2 + 1. So the next term is 31 × 2 + 1 = 63.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-009",
+  "level": 14,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'programming'\nprint(s[1:7:1].upper(), s[::-1][:3])",
+  "opts": [
+   "ROGRAM GNI",
+   "ROGRAM gni",
+   "ROGRAM ing",
+   "OGRAM pro"
+  ],
+  "correct_index": 1,
+  "explanation": "s[1:7:1] takes characters from index 1 up to (but not including) 7 in steps of 1; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-010",
+  "level": 14,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'databases'\nprint(s[0:9:3].upper(), s[::-1][:3])",
+  "opts": [
+   "DAS ses",
+   "DAS SES",
+   "DATABASES ses",
+   "ABE dat"
+  ],
+  "correct_index": 0,
+  "explanation": "s[0:9:3] takes characters from index 0 up to (but not including) 9 in steps of 3; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-011",
+  "level": 14,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [9, 4, 2, 2, 1, 6];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "48 6",
+   "40 6",
+   "19 6",
+   "38 6"
+  ],
+  "correct_index": 3,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-012",
+  "level": 14,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Om, BSc, 70); (Jay, BSc, 50); (Nia, BCA, 60); (Ira, BSc, 70); (Lal, BE, 85); (Mona, BSc, 60); (Kim, BSc, 90).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, SUM(marks) FROM students WHERE marks > 70 GROUP BY course ORDER BY course;",
+  "opts": [
+   "BE,85; BSc,90",
+   "BE,86; BSc,91",
+   "BE,88; BSc,93",
+   "BE,85"
+  ],
+  "correct_index": 0,
+  "explanation": "WHERE removes rows with marks <= 70 BEFORE grouping, then SUM adds the remaining values in each group. Result: BE,85; BSc,90.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-013",
+  "level": 14,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Jay, BSc, 55); (Mona, BCA, 50); (Ira, BSc, 55); (Nia, BSc, 55); (Lal, BSc, 80); (Om, BSc, 80); (Kim, BE, 80).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM students WHERE marks > (SELECT AVG(marks) FROM students);",
+  "opts": [
+   "6",
+   "3",
+   "(no rows)",
+   "4"
+  ],
+  "correct_index": 1,
+  "explanation": "The subquery returns the average of marks once; the outer query counts the rows above it. Result: 3.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-014",
+  "level": 14,
+  "category": "Database Concepts",
+  "topic": "Transactions",
+  "difficulty": "Hard",
+  "qtext": "Which ACID property means a transaction is applied completely or not at all?",
+  "code": null,
+  "opts": [
+   "Consistency",
+   "Atomicity",
+   "Durability",
+   "Isolation"
+  ],
+  "correct_index": 1,
+  "explanation": "Atomicity makes a transaction an all-or-nothing unit.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-14-015",
+  "level": 14,
+  "category": "Programming",
+  "topic": "OOP",
+  "difficulty": "Hard",
+  "qtext": "Which OOP principle means hiding internal details and exposing only a controlled interface?",
+  "code": null,
+  "opts": [
+   "Recursion",
+   "Encapsulation",
+   "Polymorphism",
+   "Inheritance"
+  ],
+  "correct_index": 1,
+  "explanation": "Encapsulation bundles data with methods and restricts direct access to the internals.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-001",
+  "level": 15,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Hard",
+  "qtext": "A 24-litre mixture contains milk and water in the ratio 2:1. How many litres of water must be added to make the ratio 2:3?",
+  "code": null,
+  "opts": [
+   "10 litres",
+   "16 litres",
+   "22 litres",
+   "20 litres"
+  ],
+  "correct_index": 1,
+  "explanation": "Milk = 16 L, water = 8 L. For ratio 2:3 the water must be 16 × 3 / 2 = 24 L, so add 16 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-002",
+  "level": 15,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 18 days and B can finish it in 36 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "8 days",
+   "14 days",
+   "10 days",
+   "12 days"
+  ],
+  "correct_index": 3,
+  "explanation": "Together they do 1/18 + 1/36 of the job per day. Time = (18 × 36) / (18 + 36) = 648 / 54 = 12 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-003",
+  "level": 15,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 40 days and B can finish it in 60 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "30 days",
+   "22 days",
+   "24 days",
+   "28 days"
+  ],
+  "correct_index": 2,
+  "explanation": "Together they do 1/40 + 1/60 of the job per day. Time = (40 × 60) / (40 + 60) = 2400 / 100 = 24 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-004",
+  "level": 15,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 120 m and 300 m run in opposite directions at 36 km/h and 18 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "30 s",
+   "24 s",
+   "26 s",
+   "28 s"
+  ],
+  "correct_index": 3,
+  "explanation": "Relative speed = 36 + 18 = 54 km/h = 54 × 5/18 m/s. Distance = 120 + 300 = 420 m. Time = distance / speed = 28 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-005",
+  "level": 15,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 120 m and 150 m run in opposite directions at 36 km/h and 72 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "11 s",
+   "3 s",
+   "9 s",
+   "5 s"
+  ],
+  "correct_index": 2,
+  "explanation": "Relative speed = 36 + 72 = 108 km/h = 108 × 5/18 m/s. Distance = 120 + 150 = 270 m. Time = distance / speed = 9 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-006",
+  "level": 15,
+  "category": "Logical Reasoning",
+  "topic": "Coding-Decoding",
+  "difficulty": "Hard",
+  "qtext": "In a certain code every letter is replaced by the letter 3 places ahead of it in the alphabet. How is 'INDEX' written in that code?",
+  "code": null,
+  "opts": [
+   "LQGHA",
+   "KPFGZ",
+   "FKABU",
+   "MRHIB"
+  ],
+  "correct_index": 0,
+  "explanation": "Shift each letter of INDEX forward by 3: IL → NQ → DG → EH → XA.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-007",
+  "level": 15,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Hard",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 1:10?",
+  "code": null,
+  "opts": [
+   "10°",
+   "30°",
+   "35°",
+   "25°"
+  ],
+  "correct_index": 3,
+  "explanation": "Angle = |30 × 1 - 5.5 × 10| = 25°, and the smaller angle between the hands is 25°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-008",
+  "level": 15,
+  "category": "Logical Reasoning",
+  "topic": "Direction Sense",
+  "difficulty": "Hard",
+  "qtext": "A person walks 12 km south and then turns and walks 16 km west. How far is the person from the starting point?",
+  "code": null,
+  "opts": [
+   "4 km",
+   "28 km",
+   "21 km",
+   "20 km"
+  ],
+  "correct_index": 3,
+  "explanation": "The two legs are perpendicular, so distance = √(12² + 16²) = √400 = 20 km.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-009",
+  "level": 15,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "data = [4, 3, 5, 1, 7, 5, 11, 3]\nresult = [x * 3 for x in data if x % 2 == 1 and x > 5]\nprint(sum(result), len(result))",
+  "opts": [
+   "54 3",
+   "108 2",
+   "57 2",
+   "54 2"
+  ],
+  "correct_index": 3,
+  "explanation": "The comprehension keeps odd numbers greater than 5, multiplies each by 3, and the program prints the sum and the count of the kept items: 54 2.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-010",
+  "level": 15,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "total = 0\nfor i in range(1, 11):\n    if i % 3 == 0:\n        continue\n    if total > 22:\n        break\n    total += i\nprint(total, i)",
+  "opts": [
+   "27 10",
+   "26 10",
+   "27 11",
+   "37 10"
+  ],
+  "correct_index": 0,
+  "explanation": "Trace the loop: multiples of 3 are skipped with continue, and the loop breaks once total exceeds 22. The final total and the last value of i are 27 10.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-011",
+  "level": 15,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [2, 7, 7, 1, 7, 9];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "60 6",
+   "60 5",
+   "62 6",
+   "66 6"
+  ],
+  "correct_index": 0,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-012",
+  "level": 15,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Farid, Ops, 65); (Asha, IT, 70); (Esha, IT, 65); (Dev, IT, 65); (Cara, Ops, 60); (Ben, HR, 40); (Gita, Ops, 50).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM employees WHERE salary > (SELECT AVG(salary) FROM employees);",
+  "opts": [
+   "8",
+   "6",
+   "(no rows)",
+   "5"
+  ],
+  "correct_index": 3,
+  "explanation": "The subquery returns the average of salary once; the outer query counts the rows above it. Result: 5.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-013",
+  "level": 15,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Dev, Ops, 50); (Asha, Ops, 50); (Esha, IT, 55); (Cara, HR, 40); (Ben, HR, 55); (Farid, HR, 40); (Gita, IT, 70).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT dept, MAX(salary) FROM employees GROUP BY dept ORDER BY MAX(salary) DESC LIMIT 1;",
+  "opts": [
+   "Ops,50",
+   "IT,71",
+   "IT,70",
+   "(no rows)"
+  ],
+  "correct_index": 2,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: IT,70.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-014",
+  "level": 15,
+  "category": "Web Development",
+  "topic": "HTTP",
+  "difficulty": "Hard",
+  "qtext": "Which HTTP method is intended to be idempotent and used to replace a resource completely?",
+  "code": null,
+  "opts": [
+   "POST",
+   "PUT",
+   "CONNECT",
+   "PATCH"
+  ],
+  "correct_index": 1,
+  "explanation": "PUT replaces the target resource and repeating the same request leaves the same state; POST is not idempotent.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-15-015",
+  "level": 15,
+  "category": "Programming",
+  "topic": "Algorithms",
+  "difficulty": "Hard",
+  "qtext": "What is the average-case time complexity of quicksort?",
+  "code": null,
+  "opts": [
+   "O(log n)",
+   "O(n)",
+   "O(n log n)",
+   "O(n²)"
+  ],
+  "correct_index": 2,
+  "explanation": "Quicksort splits the data roughly in half each level; the worst case O(n²) occurs with poor pivots.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-001",
+  "level": 16,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 24 days and B can finish it in 24 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "14 days",
+   "16 days",
+   "18 days",
+   "12 days"
+  ],
+  "correct_index": 3,
+  "explanation": "Together they do 1/24 + 1/24 of the job per day. Time = (24 × 24) / (24 + 24) = 576 / 48 = 12 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-002",
+  "level": 16,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 100 m and 200 m run in opposite directions at 36 km/h and 36 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "21 s",
+   "13 s",
+   "15 s",
+   "19 s"
+  ],
+  "correct_index": 2,
+  "explanation": "Relative speed = 36 + 36 = 72 km/h = 72 × 5/18 m/s. Distance = 100 + 200 = 300 m. Time = distance / speed = 15 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-003",
+  "level": 16,
+  "category": "Aptitude",
+  "topic": "Simple Interest",
+  "difficulty": "Hard",
+  "qtext": "At what rate of simple interest per annum will a sum of money triple itself in 10 years?",
+  "code": null,
+  "opts": [
+   "22%",
+   "16%",
+   "20%",
+   "24%"
+  ],
+  "correct_index": 2,
+  "explanation": "Tripling means interest = 2 × principal. 2P = P × r × 10 / 100, so r = 200 / 10 = 20%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-004",
+  "level": 16,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Hard",
+  "qtext": "A 36-litre mixture contains milk and water in the ratio 2:1. How many litres of water must be added to make the ratio 2:3?",
+  "code": null,
+  "opts": [
+   "24 litres",
+   "22 litres",
+   "18 litres",
+   "30 litres"
+  ],
+  "correct_index": 0,
+  "explanation": "Milk = 24 L, water = 12 L. For ratio 2:3 the water must be 24 × 3 / 2 = 36 L, so add 24 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-005",
+  "level": 16,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 150 m and 150 m run in opposite directions at 36 km/h and 54 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "10 s",
+   "14 s",
+   "18 s",
+   "12 s"
+  ],
+  "correct_index": 3,
+  "explanation": "Relative speed = 36 + 54 = 90 km/h = 90 × 5/18 m/s. Distance = 150 + 150 = 300 m. Time = distance / speed = 12 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-006",
+  "level": 16,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Hard",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:40?",
+  "code": null,
+  "opts": [
+   "80°",
+   "60°",
+   "85°",
+   "70°"
+  ],
+  "correct_index": 3,
+  "explanation": "Angle = |30 × 5 - 5.5 × 40| = 70°, and the smaller angle between the hands is 70°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-007",
+  "level": 16,
+  "category": "Logical Reasoning",
+  "topic": "Direction Sense",
+  "difficulty": "Hard",
+  "qtext": "A person walks 6 km west and then turns and walks 8 km north. How far is the person from the starting point?",
+  "code": null,
+  "opts": [
+   "11 km",
+   "10 km",
+   "14 km",
+   "2 km"
+  ],
+  "correct_index": 1,
+  "explanation": "The two legs are perpendicular, so distance = √(6² + 8²) = √100 = 10 km.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-008",
+  "level": 16,
+  "category": "Logical Reasoning",
+  "topic": "Coding-Decoding",
+  "difficulty": "Hard",
+  "qtext": "In a certain code every letter is replaced by the letter 3 places ahead of it in the alphabet. How is 'LOGIC' written in that code?",
+  "code": null,
+  "opts": [
+   "NQIKE",
+   "PSKMG",
+   "ORJLF",
+   "ILDFZ"
+  ],
+  "correct_index": 2,
+  "explanation": "Shift each letter of LOGIC forward by 3: LO → OR → GJ → IL → CF.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-009",
+  "level": 16,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'javascript'\nprint(s[0:6:3].upper(), s[::-1][:3])",
+  "opts": [
+   "JA tpi",
+   "JA ipt",
+   "JAVASC tpi",
+   "JA TPI"
+  ],
+  "correct_index": 0,
+  "explanation": "s[0:6:3] takes characters from index 0 up to (but not including) 6 in steps of 3; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-010",
+  "level": 16,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "data = [1, 7, 9, 12, 1, 6]\nresult = [x * 2 for x in data if x % 2 == 1 and x > 3]\nprint(sum(result), len(result))",
+  "opts": [
+   "64 2",
+   "36 4",
+   "30 1",
+   "32 2"
+  ],
+  "correct_index": 3,
+  "explanation": "The comprehension keeps odd numbers greater than 3, multiplies each by 2, and the program prints the sum and the count of the kept items: 32 2.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-011",
+  "level": 16,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [3, 6, 7, 5, 6, 6];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "33 6",
+   "68 6",
+   "66 6",
+   "66 5"
+  ],
+  "correct_index": 2,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-012",
+  "level": 16,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Lal, BSc, 60); (Jay, BCA, 80); (Ira, BE, 85); (Kim, BE, 45); (Nia, BE, 85); (Mona, BCA, 50); (Om, BE, 90).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, MAX(marks) FROM students GROUP BY course ORDER BY MAX(marks) DESC LIMIT 1;",
+  "opts": [
+   "(no rows)",
+   "BE,91",
+   "BE,90",
+   "BSc,60"
+  ],
+  "correct_index": 2,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: BE,90.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-013",
+  "level": 16,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Zoya, Pune, 300); (Meera, Delhi, 55); (Zoya, Delhi, 315); (Kunal, Goa, 165); (Raj, Pune, 185); (Meera, Pune, 145); (Raj, Goa, 385).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT city, MAX(amount) FROM orders GROUP BY city ORDER BY MAX(amount) DESC LIMIT 1;",
+  "opts": [
+   "Pune,300",
+   "Goa,385",
+   "Goa,386",
+   "(no rows)"
+  ],
+  "correct_index": 1,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: Goa,385.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-014",
+  "level": 16,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "What is the difference between DELETE and TRUNCATE?",
+  "code": null,
+  "opts": [
+   "TRUNCATE can use a WHERE clause; DELETE cannot",
+   "DELETE can use a WHERE clause; TRUNCATE removes all rows quickly",
+   "DELETE drops the table structure",
+   "They are identical in every database"
+  ],
+  "correct_index": 1,
+  "explanation": "DELETE removes selected rows (and is logged per row); TRUNCATE empties the whole table.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-16-015",
+  "level": 16,
+  "category": "Web Development",
+  "topic": "CSS",
+  "difficulty": "Hard",
+  "qtext": "Which selector has the HIGHEST specificity?",
+  "code": null,
+  "opts": [
+   "li:first-child",
+   ".menu",
+   "ul li",
+   "#menu"
+  ],
+  "correct_index": 3,
+  "explanation": "An id selector outranks class, attribute, pseudo-class and type selectors (ignoring !important and inline styles).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-001",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Compound Interest",
+  "difficulty": "Hard",
+  "qtext": "What is the compound interest on ₹8000 at 20% per annum, compounded annually, for 2 years?",
+  "code": null,
+  "opts": [
+   "₹3520",
+   "₹3200",
+   "₹3680",
+   "₹3440"
+  ],
+  "correct_index": 0,
+  "explanation": "Amount = 8000 × (1 + 20/100)² = ₹11520. Compound interest = 11520 - 8000 = ₹3520 (simple interest would be only ₹3200).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-002",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Percentages",
+  "difficulty": "Hard",
+  "qtext": "The price of an article rises from ₹200 to ₹280. What is the percentage increase?",
+  "code": null,
+  "opts": [
+   "28.6%",
+   "40%",
+   "45%",
+   "37%"
+  ],
+  "correct_index": 1,
+  "explanation": "Increase = 280 - 200 = 80. Percentage increase = (80 / 200) × 100 = 40%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-003",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Hard",
+  "qtext": "A 60-litre mixture contains milk and water in the ratio 4:1. How many litres of water must be added to make the ratio 4:2?",
+  "code": null,
+  "opts": [
+   "8 litres",
+   "12 litres",
+   "6 litres",
+   "16 litres"
+  ],
+  "correct_index": 1,
+  "explanation": "Milk = 48 L, water = 12 L. For ratio 4:2 the water must be 48 × 2 / 4 = 24 L, so add 12 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-004",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 50 years and the difference is 10 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "30 years",
+   "24 years",
+   "32 years",
+   "34 years"
+  ],
+  "correct_index": 0,
+  "explanation": "Mother = (sum + difference) / 2 = (50 + 10) / 2 = 30 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-005",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Mixtures",
+  "difficulty": "Hard",
+  "qtext": "A 72-litre mixture contains milk and water in the ratio 5:1. How many litres of water must be added to make the ratio 5:2?",
+  "code": null,
+  "opts": [
+   "10 litres",
+   "8 litres",
+   "12 litres",
+   "6 litres"
+  ],
+  "correct_index": 2,
+  "explanation": "Milk = 60 L, water = 12 L. For ratio 5:2 the water must be 60 × 2 / 5 = 24 L, so add 12 L.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-006",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Hard",
+  "qtext": "An article is marked at ₹5000. A shopkeeper allows successive discounts of 25% and 20%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹2875",
+   "₹3000",
+   "₹2750",
+   "₹3100"
+  ],
+  "correct_index": 1,
+  "explanation": "After the first discount: 5000 × 75/100 = ₹3750. After the second: that × 80/100 = ₹3000. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-007",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Permutations",
+  "difficulty": "Hard",
+  "qtext": "In how many different ways can the letters of the word 'LOGIC' be arranged?",
+  "code": null,
+  "opts": [
+   "240",
+   "125",
+   "60",
+   "120"
+  ],
+  "correct_index": 3,
+  "explanation": "The word has 5 letters that are all different, so the arrangements are 5! = 120. Answer: 120.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-008",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 10 days and B can finish it in 15 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "10 days",
+   "6 days",
+   "14 days",
+   "4 days"
+  ],
+  "correct_index": 1,
+  "explanation": "Together they do 1/10 + 1/15 of the job per day. Time = (10 × 15) / (10 + 15) = 150 / 25 = 6 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-009",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Averages",
+  "difficulty": "Hard",
+  "qtext": "The average of 5 numbers is 35.2. When one number is removed, the average of the remaining 4 numbers becomes 36. What is the number removed?",
+  "code": null,
+  "opts": [
+   "35",
+   "41",
+   "29",
+   "32"
+  ],
+  "correct_index": 3,
+  "explanation": "Total of 5 numbers = 5 × 35.2 = 176. Total of remaining 4 = 4 × 36 = 144. Removed number = 176 - 144 = 32.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-010",
+  "level": 17,
+  "category": "Aptitude",
+  "topic": "Time & Work",
+  "difficulty": "Hard",
+  "qtext": "A can finish a job in 15 days and B can finish it in 30 days. Working together, in how many days will they finish it?",
+  "code": null,
+  "opts": [
+   "8 days",
+   "12 days",
+   "14 days",
+   "10 days"
+  ],
+  "correct_index": 3,
+  "explanation": "Together they do 1/15 + 1/30 of the job per day. Time = (15 × 30) / (15 + 30) = 450 / 45 = 10 days.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-011",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 5, 11, 23, 47, 95, ?",
+  "code": null,
+  "opts": [
+   "146",
+   "191",
+   "161",
+   "206"
+  ],
+  "correct_index": 1,
+  "explanation": "Each term = previous term × 2 + 1. So the next term is 95 × 2 + 1 = 191.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-012",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Direction Sense",
+  "difficulty": "Hard",
+  "qtext": "A person walks 3 km south and then turns and walks 4 km west. How far is the person from the starting point?",
+  "code": null,
+  "opts": [
+   "6 km",
+   "1 km",
+   "7 km",
+   "5 km"
+  ],
+  "correct_index": 3,
+  "explanation": "The two legs are perpendicular, so distance = √(3² + 4²) = √25 = 5 km.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-013",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Hard",
+  "qtext": "If 1 January 2028 is a Saturday, on which day of the week does 20 August 2028 fall?",
+  "code": null,
+  "opts": [
+   "Sunday",
+   "Thursday",
+   "Tuesday",
+   "Wednesday"
+  ],
+  "correct_index": 0,
+  "explanation": "There are 232 days between the two dates. 232 mod 7 = 1, so move 1 day(s) ahead of Saturday to reach Sunday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-014",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Hard",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 10:20?",
+  "code": null,
+  "opts": [
+   "180°",
+   "170°",
+   "165°",
+   "185°"
+  ],
+  "correct_index": 1,
+  "explanation": "Angle = |30 × 10 - 5.5 × 20| = 190°, and the smaller angle between the hands is 170°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-015",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Direction Sense",
+  "difficulty": "Hard",
+  "qtext": "A person walks 5 km north and then turns and walks 12 km east. How far is the person from the starting point?",
+  "code": null,
+  "opts": [
+   "14 km",
+   "17 km",
+   "7 km",
+   "13 km"
+  ],
+  "correct_index": 3,
+  "explanation": "The two legs are perpendicular, so distance = √(5² + 12²) = √169 = 13 km.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-016",
+  "level": 17,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 7, 11, 17, 25, 35, 47, ?",
+  "code": null,
+  "opts": [
+   "52",
+   "55",
+   "58",
+   "61"
+  ],
+  "correct_index": 3,
+  "explanation": "The differences are 4, 6, 8, 10, 12 — each difference grows by 2, so the next difference is 14 and the next term is 47 + 14 = 61.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-017",
+  "level": 17,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "total = 0\nfor i in range(1, 9):\n    if i % 5 == 0:\n        continue\n    if total > 18:\n        break\n    total += i\nprint(total, i)",
+  "opts": [
+   "23 8",
+   "22 8",
+   "23 9",
+   "31 8"
+  ],
+  "correct_index": 0,
+  "explanation": "Trace the loop: multiples of 5 are skipped with continue, and the loop breaks once total exceeds 18. The final total and the last value of i are 23 8.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-018",
+  "level": 17,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['b', 'c', 'b', 'c', 'd', 'c', 'b', 'd', 'd', 'c']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "c 3 3",
+   "c 4 2",
+   "c 4 3",
+   "c 5 3"
+  ],
+  "correct_index": 2,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-019",
+  "level": 17,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "total = 0\nfor i in range(1, 10):\n    if i % 5 == 0:\n        continue\n    if total > 20:\n        break\n    total += i\nprint(total, i)",
+  "opts": [
+   "23 8",
+   "23 9",
+   "31 8",
+   "22 8"
+  ],
+  "correct_index": 0,
+  "explanation": "Trace the loop: multiples of 5 are skipped with continue, and the loop breaks once total exceeds 20. The final total and the last value of i are 23 8.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-020",
+  "level": 17,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'framework'\nprint(s[2:8:2].upper(), s[::-1][:3])",
+  "opts": [
+   "AEO kro",
+   "AEO ork",
+   "AEO KRO",
+   "MWR fra"
+  ],
+  "correct_index": 0,
+  "explanation": "s[2:8:2] takes characters from index 2 up to (but not including) 8 in steps of 2; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-021",
+  "level": 17,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [5, 9, 8, 2, 1, 4];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "52 6",
+   "54 6",
+   "26 6",
+   "58 6"
+  ],
+  "correct_index": 0,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-022",
+  "level": 17,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [9, 2, 7, 1, 5, 9];\nconst r = xs.filter(x => x > 4).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "62 6",
+   "60 6",
+   "30 6",
+   "60 5"
+  ],
+  "correct_index": 1,
+  "explanation": "filter keeps elements greater than 4, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-023",
+  "level": 17,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Asha, Ops, 65); (Ben, IT, 40); (Cara, IT, 40); (Dev, HR, 60); (Gita, IT, 45); (Esha, IT, 40); (Farid, Ops, 45).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT dept, MAX(salary) FROM employees GROUP BY dept ORDER BY MAX(salary) DESC LIMIT 1;",
+  "opts": [
+   "IT,45",
+   "(no rows)",
+   "Ops,65",
+   "Ops,66"
+  ],
+  "correct_index": 2,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: Ops,65.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-024",
+  "level": 17,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Meera, Delhi, 395); (Kunal, Delhi, 135); (Meera, Goa, 275); (Raj, Delhi, 365); (Raj, Delhi, 385); (Zoya, Pune, 305); (Zoya, Goa, 290).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM orders WHERE amount > (SELECT AVG(amount) FROM orders);",
+  "opts": [
+   "6",
+   "3",
+   "4",
+   "(no rows)"
+  ],
+  "correct_index": 1,
+  "explanation": "The subquery returns the average of amount once; the outer query counts the rows above it. Result: 3.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-025",
+  "level": 17,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Ben, HR, 60); (Esha, HR, 65); (Gita, IT, 70); (Farid, HR, 50); (Dev, Ops, 70); (Asha, IT, 40); (Cara, IT, 45).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT dept, MAX(salary) FROM employees GROUP BY dept ORDER BY MAX(salary) DESC LIMIT 1;",
+  "opts": [
+   "Ops,70",
+   "Ops,71",
+   "(no rows)",
+   "HR,65"
+  ],
+  "correct_index": 0,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: Ops,70.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-026",
+  "level": 17,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Kunal, Pune, 225); (Zoya, Goa, 340); (Raj, Pune, 80); (Meera, Pune, 245); (Zoya, Delhi, 265); (Raj, Delhi, 120); (Meera, Pune, 295).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM orders WHERE amount > (SELECT AVG(amount) FROM orders);",
+  "opts": [
+   "(no rows)",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct_index": 1,
+  "explanation": "The subquery returns the average of amount once; the outer query counts the rows above it. Result: 5.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-027",
+  "level": 17,
+  "category": "Database Concepts",
+  "topic": "Keys",
+  "difficulty": "Hard",
+  "qtext": "What does a FOREIGN KEY constraint enforce?",
+  "code": null,
+  "opts": [
+   "Values must match an existing key in the referenced table",
+   "Values are stored in sorted order",
+   "Values must be unique in the table",
+   "Values can never be NULL"
+  ],
+  "correct_index": 0,
+  "explanation": "A foreign key keeps references valid (referential integrity).",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-028",
+  "level": 17,
+  "category": "Web Development",
+  "topic": "Security",
+  "difficulty": "Hard",
+  "qtext": "Which measure best prevents stored XSS when showing user-supplied text on a page?",
+  "code": null,
+  "opts": [
+   "Store the text in lowercase",
+   "Hide the text with CSS",
+   "Use a longer session timeout",
+   "Escape/encode the text for the HTML context"
+  ],
+  "correct_index": 3,
+  "explanation": "Output encoding makes the browser treat input as text, not markup.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-029",
+  "level": 17,
+  "category": "Web Development",
+  "topic": "CSS",
+  "difficulty": "Hard",
+  "qtext": "In the CSS box model, what is the order of areas from the content outwards?",
+  "code": null,
+  "opts": [
+   "padding, content, border, margin",
+   "content, border, padding, margin",
+   "content, margin, padding, border",
+   "content, padding, border, margin"
+  ],
+  "correct_index": 3,
+  "explanation": "Content is surrounded by padding, then the border, then the outer margin.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-17-030",
+  "level": 17,
+  "category": "Programming",
+  "topic": "Data Structures",
+  "difficulty": "Hard",
+  "qtext": "Which data structure follows the Last-In-First-Out (LIFO) principle?",
+  "code": null,
+  "opts": [
+   "Queue",
+   "Stack",
+   "Binary tree",
+   "Linked list"
+  ],
+  "correct_index": 1,
+  "explanation": "In a stack the most recently pushed item is the first to be popped.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-001",
+  "level": 18,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 50 years and the difference is 16 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "31 years",
+   "27 years",
+   "33 years",
+   "29 years"
+  ],
+  "correct_index": 2,
+  "explanation": "Mother = (sum + difference) / 2 = (50 + 16) / 2 = 33 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-002",
+  "level": 18,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 54 years and the difference is 16 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "39 years",
+   "41 years",
+   "31 years",
+   "35 years"
+  ],
+  "correct_index": 3,
+  "explanation": "Mother = (sum + difference) / 2 = (54 + 16) / 2 = 35 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-003",
+  "level": 18,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 200 m and 150 m run in opposite directions at 54 km/h and 36 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "14 s",
+   "12 s",
+   "20 s",
+   "18 s"
+  ],
+  "correct_index": 0,
+  "explanation": "Relative speed = 54 + 36 = 90 km/h = 90 × 5/18 m/s. Distance = 200 + 150 = 350 m. Time = distance / speed = 14 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-004",
+  "level": 18,
+  "category": "Aptitude",
+  "topic": "Percentages",
+  "difficulty": "Hard",
+  "qtext": "The price of an article rises from ₹1200 to ₹1344. What is the percentage increase?",
+  "code": null,
+  "opts": [
+   "17%",
+   "12%",
+   "9%",
+   "10.7%"
+  ],
+  "correct_index": 1,
+  "explanation": "Increase = 1344 - 1200 = 144. Percentage increase = (144 / 1200) × 100 = 12%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-005",
+  "level": 18,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 41 years and the difference is 7 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "18 years",
+   "24 years",
+   "26 years",
+   "20 years"
+  ],
+  "correct_index": 1,
+  "explanation": "Mother = (sum + difference) / 2 = (41 + 7) / 2 = 24 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-006",
+  "level": 18,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Hard",
+  "qtext": "If 1 January 2027 is a Friday, on which day of the week does 27 December 2027 fall?",
+  "code": null,
+  "opts": [
+   "Saturday",
+   "Thursday",
+   "Monday",
+   "Tuesday"
+  ],
+  "correct_index": 2,
+  "explanation": "There are 360 days between the two dates. 360 mod 7 = 3, so move 3 day(s) ahead of Friday to reach Monday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-007",
+  "level": 18,
+  "category": "Logical Reasoning",
+  "topic": "Coding-Decoding",
+  "difficulty": "Hard",
+  "qtext": "In a certain code every letter is replaced by the letter 4 places ahead of it in the alphabet. How is 'CODE' written in that code?",
+  "code": null,
+  "opts": [
+   "HTIJ",
+   "FRGH",
+   "YKZA",
+   "GSHI"
+  ],
+  "correct_index": 3,
+  "explanation": "Shift each letter of CODE forward by 4: CG → OS → DH → EI.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-008",
+  "level": 18,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 3, 13, 53, 213, 853, ?",
+  "code": null,
+  "opts": [
+   "3129",
+   "2561",
+   "3413",
+   "3981"
+  ],
+  "correct_index": 2,
+  "explanation": "Each term = previous term × 4 + 1. So the next term is 853 × 4 + 1 = 3413.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-009",
+  "level": 18,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'questionme'\nprint(s[1:6:1].upper(), s[::-1][:3])",
+  "opts": [
+   "UESTI EMN",
+   "UESTI nme",
+   "UESTI emn",
+   "ESTI que"
+  ],
+  "correct_index": 2,
+  "explanation": "s[1:6:1] takes characters from index 1 up to (but not including) 6 in steps of 1; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-010",
+  "level": 18,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'algorithm'\nprint(s[1:8:2].upper(), s[::-1][:3])",
+  "opts": [
+   "LGORITH mht",
+   "LOIH mht",
+   "LOIH thm",
+   "GRT alg"
+  ],
+  "correct_index": 1,
+  "explanation": "s[1:8:2] takes characters from index 1 up to (but not including) 8 in steps of 2; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-011",
+  "level": 18,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript statement print?",
+  "code": "console.log(0.1 + 0.2 === 0.3);",
+  "opts": [
+   "false",
+   "0",
+   "NaN",
+   "1,23"
+  ],
+  "correct_index": 0,
+  "explanation": "Binary floating point is not exact. Evaluating 0.1 + 0.2 === 0.3 gives false.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-012",
+  "level": 18,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Lal, BCA, 55); (Mona, BSc, 85); (Om, BE, 60); (Kim, BE, 45); (Ira, BE, 65); (Jay, BCA, 90); (Nia, BSc, 55).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, COUNT(*) FROM students GROUP BY course HAVING COUNT(*) >= 2 ORDER BY course;",
+  "opts": [
+   "BCA,2; BE,3",
+   "BCA,3; BE,4; BSc,3",
+   "BCA,2; BE,3; BSc,2",
+   "BE,3"
+  ],
+  "correct_index": 2,
+  "explanation": "GROUP BY collapses rows by course, COUNT(*) counts rows in each group and HAVING filters the groups (not individual rows). Result: BCA,2; BE,3; BSc,2.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-013",
+  "level": 18,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Kim, BE, 55); (Ira, BE, 55); (Om, BCA, 60); (Jay, BSc, 75); (Nia, BCA, 50); (Lal, BSc, 70); (Mona, BE, 80).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, SUM(marks) FROM students WHERE marks > 60 GROUP BY course ORDER BY course;",
+  "opts": [
+   "BE,81; BSc,146",
+   "BE,80",
+   "BE,80; BSc,75",
+   "BE,80; BSc,145"
+  ],
+  "correct_index": 3,
+  "explanation": "WHERE removes rows with marks <= 60 BEFORE grouping, then SUM adds the remaining values in each group. Result: BE,80; BSc,145.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-014",
+  "level": 18,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Which SQL clause filters GROUPS after aggregation?",
+  "code": null,
+  "opts": [
+   "LIMIT",
+   "WHERE",
+   "ORDER BY",
+   "HAVING"
+  ],
+  "correct_index": 3,
+  "explanation": "WHERE filters rows before grouping; HAVING filters the aggregated groups.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-18-015",
+  "level": 18,
+  "category": "Database Concepts",
+  "topic": "Transactions",
+  "difficulty": "Hard",
+  "qtext": "Which ACID property guarantees that a committed transaction survives a crash?",
+  "code": null,
+  "opts": [
+   "Durability",
+   "Isolation",
+   "Atomicity",
+   "Consistency"
+  ],
+  "correct_index": 0,
+  "explanation": "Durability means committed changes are permanently stored even after failures.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-001",
+  "level": 19,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 100 m and 100 m run in opposite directions at 36 km/h and 54 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "8 s",
+   "10 s",
+   "2 s",
+   "12 s"
+  ],
+  "correct_index": 0,
+  "explanation": "Relative speed = 36 + 54 = 90 km/h = 90 × 5/18 m/s. Distance = 100 + 100 = 200 m. Time = distance / speed = 8 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-002",
+  "level": 19,
+  "category": "Aptitude",
+  "topic": "Percentages",
+  "difficulty": "Hard",
+  "qtext": "The price of an article rises from ₹1200 to ₹1680. What is the percentage increase?",
+  "code": null,
+  "opts": [
+   "45%",
+   "40%",
+   "37%",
+   "28.6%"
+  ],
+  "correct_index": 1,
+  "explanation": "Increase = 1680 - 1200 = 480. Percentage increase = (480 / 1200) × 100 = 40%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-003",
+  "level": 19,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Hard",
+  "qtext": "An article is marked at ₹5000. A shopkeeper allows successive discounts of 30% and 10%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹3150",
+   "₹3250",
+   "₹3025",
+   "₹3000"
+  ],
+  "correct_index": 0,
+  "explanation": "After the first discount: 5000 × 70/100 = ₹3500. After the second: that × 90/100 = ₹3150. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-004",
+  "level": 19,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Hard",
+  "qtext": "An article is marked at ₹4000. A shopkeeper allows successive discounts of 20% and 10%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹2880",
+   "₹2960",
+   "₹2800",
+   "₹2780"
+  ],
+  "correct_index": 0,
+  "explanation": "After the first discount: 4000 × 80/100 = ₹3200. After the second: that × 90/100 = ₹2880. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-005",
+  "level": 19,
+  "category": "Aptitude",
+  "topic": "Percentages",
+  "difficulty": "Hard",
+  "qtext": "The price of an article rises from ₹200 to ₹220. What is the percentage increase?",
+  "code": null,
+  "opts": [
+   "15%",
+   "7%",
+   "9.1%",
+   "10%"
+  ],
+  "correct_index": 3,
+  "explanation": "Increase = 220 - 200 = 20. Percentage increase = (20 / 200) × 100 = 10%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-006",
+  "level": 19,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 2, 7, 22, 67, 202, ?",
+  "code": null,
+  "opts": [
+   "607",
+   "457",
+   "757",
+   "557"
+  ],
+  "correct_index": 0,
+  "explanation": "Each term = previous term × 3 + 1. So the next term is 202 × 3 + 1 = 607.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-007",
+  "level": 19,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 3, 7, 15, 31, 63, ?",
+  "code": null,
+  "opts": [
+   "127",
+   "157",
+   "137",
+   "117"
+  ],
+  "correct_index": 0,
+  "explanation": "Each term = previous term × 2 + 1. So the next term is 63 × 2 + 1 = 127.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-008",
+  "level": 19,
+  "category": "Logical Reasoning",
+  "topic": "Clocks",
+  "difficulty": "Hard",
+  "qtext": "What is the smaller angle between the hour hand and the minute hand of a clock at 6:20?",
+  "code": null,
+  "opts": [
+   "80°",
+   "55°",
+   "85°",
+   "70°"
+  ],
+  "correct_index": 3,
+  "explanation": "Angle = |30 × 6 - 5.5 × 20| = 70°, and the smaller angle between the hands is 70°.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-009",
+  "level": 19,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['d', 'c', 'b', 'a', 'c', 'b', 'b']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "b 4 4",
+   "b 2 4",
+   "b 3 4",
+   "b 3 3"
+  ],
+  "correct_index": 2,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-010",
+  "level": 19,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "words = ['d', 'a', 'c', 'd', 'c', 'd', 'c', 'c', 'a']\ncounts = {}\nfor w in words:\n    counts[w] = counts.get(w, 0) + 1\nbest = max(counts, key=counts.get)\nprint(best, counts[best], len(counts))",
+  "opts": [
+   "c 3 3",
+   "c 4 4",
+   "c 4 3",
+   "c 4 2"
+  ],
+  "correct_index": 2,
+  "explanation": "The loop builds a frequency dictionary. max(..., key=counts.get) returns the most frequent key (the first one in case of a tie); the program prints that key, its count and the number of distinct keys.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-011",
+  "level": 19,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [4, 8, 5, 1, 2, 3];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "40 5",
+   "42 6",
+   "40 6",
+   "46 6"
+  ],
+  "correct_index": 2,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-012",
+  "level": 19,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Meera, Goa, 150); (Raj, Pune, 335); (Zoya, Pune, 235); (Raj, Pune, 135); (Meera, Delhi, 275); (Kunal, Pune, 215); (Zoya, Delhi, 75).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM orders WHERE amount > (SELECT AVG(amount) FROM orders);",
+  "opts": [
+   "5",
+   "4",
+   "7",
+   "(no rows)"
+  ],
+  "correct_index": 1,
+  "explanation": "The subquery returns the average of amount once; the outer query counts the rows above it. Result: 4.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-013",
+  "level": 19,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table students(id, name, course, marks) contains these rows (id is 1..7 in order): (Ira, BE, 70); (Nia, BSc, 80); (Jay, BE, 90); (Mona, BCA, 45); (Kim, BCA, 60); (Lal, BE, 85); (Om, BCA, 75).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT course, MAX(marks) FROM students GROUP BY course ORDER BY MAX(marks) DESC LIMIT 1;",
+  "opts": [
+   "BE,91",
+   "(no rows)",
+   "BE,90",
+   "BCA,75"
+  ],
+  "correct_index": 2,
+  "explanation": "Each group's maximum is computed first; ordering by it in descending order and taking LIMIT 1 returns the top group. Result: BE,90.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-014",
+  "level": 19,
+  "category": "Programming",
+  "topic": "Algorithms",
+  "difficulty": "Hard",
+  "qtext": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+  "code": null,
+  "opts": [
+   "O(n)",
+   "O(n log n)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "correct_index": 3,
+  "explanation": "Each step halves the search range, giving logarithmic time.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-19-015",
+  "level": 19,
+  "category": "Database Concepts",
+  "topic": "Normalisation",
+  "difficulty": "Hard",
+  "qtext": "A table is in Third Normal Form (3NF) when it is in 2NF and…",
+  "code": null,
+  "opts": [
+   "has no transitive dependency of non-key attributes on the key",
+   "contains only one column",
+   "has no primary key",
+   "has no foreign keys"
+  ],
+  "correct_index": 0,
+  "explanation": "3NF removes transitive dependencies: non-key attributes must depend only on the key.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-001",
+  "level": 20,
+  "category": "Aptitude",
+  "topic": "Ages",
+  "difficulty": "Hard",
+  "qtext": "The sum of the ages of a mother and her daughter is 62 years and the difference is 24 years. How old is the mother?",
+  "code": null,
+  "opts": [
+   "43 years",
+   "49 years",
+   "37 years",
+   "41 years"
+  ],
+  "correct_index": 0,
+  "explanation": "Mother = (sum + difference) / 2 = (62 + 24) / 2 = 43 years.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-002",
+  "level": 20,
+  "category": "Aptitude",
+  "topic": "Discounts",
+  "difficulty": "Hard",
+  "qtext": "An article is marked at ₹4000. A shopkeeper allows successive discounts of 25% and 20%. What is the selling price?",
+  "code": null,
+  "opts": [
+   "₹2300",
+   "₹2200",
+   "₹2480",
+   "₹2400"
+  ],
+  "correct_index": 3,
+  "explanation": "After the first discount: 4000 × 75/100 = ₹3000. After the second: that × 80/100 = ₹2400. Successive discounts are not simply added.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-003",
+  "level": 20,
+  "category": "Aptitude",
+  "topic": "Percentages",
+  "difficulty": "Hard",
+  "qtext": "The price of an article rises from ₹1200 to ₹1440. What is the percentage increase?",
+  "code": null,
+  "opts": [
+   "17%",
+   "16.7%",
+   "20%",
+   "25%"
+  ],
+  "correct_index": 2,
+  "explanation": "Increase = 1440 - 1200 = 240. Percentage increase = (240 / 1200) × 100 = 20%.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-004",
+  "level": 20,
+  "category": "Aptitude",
+  "topic": "Permutations",
+  "difficulty": "Hard",
+  "qtext": "In how many different ways can the letters of the word 'PYTHON' be arranged?",
+  "code": null,
+  "opts": [
+   "726",
+   "360",
+   "1440",
+   "720"
+  ],
+  "correct_index": 3,
+  "explanation": "The word has 6 letters that are all different, so the arrangements are 6! = 720. Answer: 720.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-005",
+  "level": 20,
+  "category": "Aptitude",
+  "topic": "Time, Speed & Distance",
+  "difficulty": "Hard",
+  "qtext": "Two trains of lengths 100 m and 100 m run in opposite directions at 54 km/h and 36 km/h. In how many seconds do they completely cross each other?",
+  "code": null,
+  "opts": [
+   "12 s",
+   "2 s",
+   "10 s",
+   "8 s"
+  ],
+  "correct_index": 3,
+  "explanation": "Relative speed = 54 + 36 = 90 km/h = 90 × 5/18 m/s. Distance = 100 + 100 = 200 m. Time = distance / speed = 8 s.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-006",
+  "level": 20,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 8, 34, 13, 29, 18, 24, 23, 19, ?",
+  "code": null,
+  "opts": [
+   "24",
+   "32",
+   "26",
+   "28"
+  ],
+  "correct_index": 3,
+  "explanation": "This is two interleaved series. Terms in odd positions go up by 5 (8, 13…) and terms in even positions go down by 5. The next term is in an odd position: 23 + 5 = 28.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-007",
+  "level": 20,
+  "category": "Logical Reasoning",
+  "topic": "Calendar",
+  "difficulty": "Hard",
+  "qtext": "If 1 January 2026 is a Thursday, on which day of the week does 10 October 2026 fall?",
+  "code": null,
+  "opts": [
+   "Sunday",
+   "Wednesday",
+   "Saturday",
+   "Tuesday"
+  ],
+  "correct_index": 2,
+  "explanation": "There are 282 days between the two dates. 282 mod 7 = 2, so move 2 day(s) ahead of Thursday to reach Saturday.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-008",
+  "level": 20,
+  "category": "Logical Reasoning",
+  "topic": "Series & Patterns",
+  "difficulty": "Hard",
+  "qtext": "Find the next number in the series: 7, 11, 18, 28, 41, 57, ?",
+  "code": null,
+  "opts": [
+   "80",
+   "84",
+   "76",
+   "72"
+  ],
+  "correct_index": 2,
+  "explanation": "The differences are 4, 7, 10, 13, 16 — each difference grows by 3, so the next difference is 19 and the next term is 57 + 19 = 76.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-009",
+  "level": 20,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "s = 'questionme'\nprint(s[2:7:3].upper(), s[::-1][:3])",
+  "opts": [
+   "SO que",
+   "ESTIO emn",
+   "EI EMN",
+   "EI emn"
+  ],
+  "correct_index": 3,
+  "explanation": "s[2:7:3] takes characters from index 2 up to (but not including) 7 in steps of 3; s[::-1][:3] is the first three characters of the reversed string.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-010",
+  "level": 20,
+  "category": "Programming",
+  "topic": "Python",
+  "difficulty": "Hard",
+  "qtext": "What is the output of this Python program?",
+  "code": "data = [9, 4, 8, 10, 10, 2, 12, 10]\nresult = [x * 2 for x in data if x % 2 == 1 and x > 6]\nprint(sum(result), len(result))",
+  "opts": [
+   "20 1",
+   "16 0",
+   "18 1",
+   "18 2"
+  ],
+  "correct_index": 2,
+  "explanation": "The comprehension keeps odd numbers greater than 6, multiplies each by 2, and the program prints the sum and the count of the kept items: 18 1.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-011",
+  "level": 20,
+  "category": "Programming",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What will this JavaScript program print?",
+  "code": "const xs = [2, 5, 8, 5, 1, 1];\nconst r = xs.filter(x => x > 2).map(x => x * 2).reduce((a, b) => a + b, 0);\nconsole.log(r, xs.length);",
+  "opts": [
+   "36 5",
+   "18 6",
+   "38 6",
+   "36 6"
+  ],
+  "correct_index": 3,
+  "explanation": "filter keeps elements greater than 2, map doubles them, reduce adds them up; xs.length is unchanged by filter.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-012",
+  "level": 20,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table employees(id, name, dept, salary) contains these rows (id is 1..7 in order): (Asha, HR, 40); (Dev, IT, 60); (Gita, Ops, 65); (Ben, HR, 55); (Farid, HR, 40); (Esha, HR, 50); (Cara, IT, 45).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT COUNT(*) FROM employees WHERE salary > (SELECT AVG(salary) FROM employees);",
+  "opts": [
+   "3",
+   "6",
+   "4",
+   "(no rows)"
+  ],
+  "correct_index": 0,
+  "explanation": "The subquery returns the average of salary once; the outer query counts the rows above it. Result: 3.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-013",
+  "level": 20,
+  "category": "Database Concepts",
+  "topic": "SQL",
+  "difficulty": "Hard",
+  "qtext": "Table orders(id, customer, city, amount) contains these rows (id is 1..7 in order): (Zoya, Delhi, 205); (Kunal, Pune, 115); (Raj, Delhi, 350); (Raj, Delhi, 330); (Meera, Delhi, 185); (Zoya, Pune, 290); (Meera, Delhi, 55).\nWhat does the query return? (Rows are separated by semicolons.)",
+  "code": "SELECT city, COUNT(*) FROM orders GROUP BY city HAVING COUNT(*) >= 2 ORDER BY city;",
+  "opts": [
+   "Delhi,8; Pune,5",
+   "Delhi,6; Pune,3",
+   "Delhi,5",
+   "Delhi,5; Pune,2"
+  ],
+  "correct_index": 3,
+  "explanation": "GROUP BY collapses rows by city, COUNT(*) counts rows in each group and HAVING filters the groups (not individual rows). Result: Delhi,5; Pune,2.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-014",
+  "level": 20,
+  "category": "Web Development",
+  "topic": "JavaScript",
+  "difficulty": "Hard",
+  "qtext": "What does `event.preventDefault()` do in a form's submit handler?",
+  "code": null,
+  "opts": [
+   "Reloads the page",
+   "Stops the browser's default form submission",
+   "Stops the event from bubbling up",
+   "Removes the event listener"
+  ],
+  "correct_index": 1,
+  "explanation": "preventDefault cancels the default action; stopPropagation is what stops bubbling.",
+  "source": "supplement",
+  "legacy_category": ""
+ },
+ {
+  "key": "supp-20-015",
+  "level": 20,
+  "category": "Programming",
+  "topic": "OOP",
+  "difficulty": "Hard",
+  "qtext": "Method overriding is an example of which OOP concept?",
+  "code": null,
+  "opts": [
+   "Compile-time polymorphism",
+   "Abstraction of data",
+   "Runtime polymorphism",
+   "Encapsulation"
+  ],
+  "correct_index": 2,
+  "explanation": "A subclass provides its own implementation; the version that runs is chosen at runtime.",
+  "source": "supplement",
+  "legacy_category": ""
+ }
+]
