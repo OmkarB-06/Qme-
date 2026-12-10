@@ -1,0 +1,11 @@
+{% extends "base_auth.html" %}
+{% block title %}Manage consent{% endblock %}
+{% block brand_copy %}<h1>Manage consent</h1><p>You can withdraw the consent you gave for a student's {{ brand }} account at any time.</p>{% endblock %}
+{% block panel %}
+<div class="auth-card small card" id="manage-root" data-token="{{ token }}">
+  <h2>Withdraw consent</h2>
+  <div id="msg" class="alert hidden"></div>
+  <div id="state"></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/consent.js') }}"></script>{% endblock %}

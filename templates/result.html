@@ -1,0 +1,12 @@
+{% extends "base_app.html" %}{% block title %}Result{% endblock %}
+{% block content %}
+<div id="loading" class="card center"><span class="spinner"></span> Loading your result…</div>
+<div id="error" class="card hidden"></div>
+<div id="result" class="hidden">
+  <div class="result-hero"><div class="grade" id="grade">–</div><h1 id="title" style="margin:0 0 4px;font-size:1.7rem"></h1><p class="muted" id="verdict" style="margin:0"></p>
+    <div class="row" style="justify-content:center;margin-top:16px" id="actions"></div></div>
+  <div class="stats" id="stats"></div>
+  <div class="card"><div class="card-head"><h2>Answer review</h2><div class="chips" id="rf"><button class="chip active" data-f="all">All</button><button class="chip" data-f="wrong">Incorrect</button><button class="chip" data-f="skipped">Unanswered</button><button class="chip" data-f="right">Correct</button></div></div><div id="review"></div></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/result.js') }}"></script>{% endblock %}

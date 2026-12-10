@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="csrf-token" content="{{ csrf_token }}">
+<title>Admin · {{ brand }}</title><link rel="stylesheet" href="{{ url_for('static', filename='css/qme.css') }}">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+    <a class="brand" href="/admin"><span class="brand-mark">Q me</span><span><span class="brand-name">{{ brand }}</span><br><span class="brand-sub">Admin</span></span></a>
+    <nav class="side-nav" id="side-nav"></nav>
+    <div class="side-foot"><div class="small" id="who" style="margin-bottom:8px"></div><button class="btn ghost sm block" id="logout">Sign out</button></div>
+  </aside>
+  <div class="admin-main">
+    <header class="admin-top"><div class="row"><button class="btn ghost sm menu-btn" id="menu" aria-label="Open navigation">☰</button><h1 id="page-title">Overview</h1></div><div class="row"><div class="row" id="top-actions"></div><button class="btn ghost sm" id="logout-top">Sign out</button></div></header>
+    <main class="admin-content" id="content"><p class="muted">Loading…</p></main>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/qme.js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin-core.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin-content.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin-insights.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin-team.js') }}"></script>
+</body>
+</html>

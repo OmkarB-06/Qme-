@@ -1,0 +1,8 @@
+{% extends "base_app.html" %}{% block title %}Level Trail{% endblock %}
+{% block content %}
+<div class="row between"><div><span class="eyebrow">Level Trail</span><h1 style="margin:0;font-size:clamp(1.5rem,3vw,2.1rem)">Choose your next level</h1></div><div class="chips" id="filters"><button class="chip active" data-f="all">All</button><button class="chip" data-f="available">Available</button><button class="chip" data-f="passed">Cleared</button></div></div>
+<p class="muted" id="summary">Loading levels…</p>
+<div id="trail"></div>
+<div class="modal-backdrop" id="level-modal"><div class="modal" id="level-box"></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/student-pages.js') }}"></script>{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base_auth.html" %}
+{% block title %}Parent / guardian verification{% endblock %}
+{% block brand_copy %}<h1>Parent &amp; guardian verification</h1><p>A student has asked to use {{ brand }}. Because they are under 18, we need your verified consent first.</p>{% endblock %}
+{% block panel %}
+<div class="auth-card card" id="guardian-root" data-token="{{ token }}">
+  <h2>Verify and decide</h2>
+  <div id="msg" class="alert hidden"></div>
+  <div id="state"><p class="muted">Loading…</p></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/consent.js') }}"></script>{% endblock %}

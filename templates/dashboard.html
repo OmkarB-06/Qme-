@@ -1,0 +1,13 @@
+{% extends "base_app.html" %}{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div id="welcome-slot"></div>
+<div class="row between" style="margin-bottom:16px"><div><span class="eyebrow">Dashboard</span><h1 style="margin:0;font-size:clamp(1.5rem,3vw,2.1rem)">Hi, <span data-user-name>…</span></h1></div><a class="btn warm" href="/progress">View my progress →</a></div>
+<div id="running"></div>
+<div class="stats" id="stats"></div>
+<div class="grid g2">
+  <section class="card"><div class="card-head"><h3>Continue your climb</h3><a class="btn sm secondary" href="/trail">All levels</a></div><div id="next-level"><p class="muted">Loading…</p></div></section>
+  <section class="card"><div class="card-head"><h3>Mock tests for you</h3><a class="btn sm secondary" href="/mock-tests">View all</a></div><div id="mock-peek"><p class="muted">Loading…</p></div></section>
+</div>
+<section class="card" style="margin-top:16px"><div class="card-head"><h3>Recent attempts</h3></div><div id="recent"></div></section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/student-pages.js') }}"></script>{% endblock %}

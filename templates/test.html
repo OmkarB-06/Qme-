@@ -1,0 +1,25 @@
+{% extends "base_app.html" %}{% block title %}Assessment{% endblock %}
+{% block content %}
+<div id="test-root" data-kind="{{ kind }}" data-ref="{{ ref }}">
+  <div id="loading" class="card center"><span class="spinner"></span> Preparing your test…</div>
+  <div id="error" class="card hidden"></div>
+  <div id="test" class="hidden">
+    <div class="test-top"><div><span class="eyebrow" id="t-sub"></span><h1 id="t-title" style="margin:0;font-size:1.5rem"></h1></div>
+      <div class="row"><span class="small muted" id="save-state" aria-live="polite">Answers save automatically</span><div class="timer" id="timer" role="timer" aria-live="off">--:--</div></div></div>
+    <div class="test-layout">
+      <section class="card" aria-live="polite">
+        <div class="row between"><span class="badge" id="q-count"></span><span class="badge warm" id="q-cat"></span></div>
+        <div class="progress-track" style="margin-top:12px"><div class="progress-fill" id="bar"></div></div>
+        <div class="qtext" id="q-text"></div><pre class="code hidden" id="q-code"></pre>
+        <div id="q-opts" role="radiogroup" aria-label="Answer options"></div>
+        <div class="qnav"><button class="btn ghost" id="prev">← Previous</button><button class="btn ghost" id="clear">Clear answer</button><button class="btn secondary" id="next">Next →</button></div>
+      </section>
+      <aside class="card sticky-side"><h3 style="margin-bottom:10px">Questions</h3><div class="jump" id="jump"></div>
+        <div class="legend"><span><i style="background:var(--q-lavender)"></i>Answered</span><span><i style="background:#fff"></i>Not answered</span></div>
+        <p class="small muted" style="margin:12px 0"><span id="answered">0</span> of <span id="total">0</span> answered. If you leave, the timer keeps running and you can resume.</p>
+        <button class="btn primary block" id="submit-btn">Submit test</button></aside>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/test.js') }}"></script>{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base_auth.html" %}
+{% block title %}Waiting for parental consent{% endblock %}
+{% block brand_copy %}<h1>Almost there!</h1><p>Your account will be activated as soon as your parent or guardian confirms.</p>{% endblock %}
+{% block panel %}
+<div class="auth-card card" id="pending-root">
+  <h2>Waiting for parental consent</h2>
+  <div id="msg" class="alert hidden"></div>
+  <div id="state"><p class="muted">Loading…</p></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/consent.js') }}"></script>{% endblock %}

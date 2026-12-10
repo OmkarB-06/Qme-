@@ -1,0 +1,40 @@
+{% extends "base_public.html" %}
+{% block title %}Help &amp; support · {{ brand }} (Q me){% endblock %}
+{% block content %}
+<div class="page doc">
+  <span class="eyebrow">Help &amp; support</span>
+  <h1>How can we help?</h1>
+  <p class="lead">Guidance for getting started, taking assessments, understanding results and fixing common problems.</p>
+  <div class="chips" style="margin-bottom:10px"><a class="chip" href="#start">Getting started</a><a class="chip" href="#faq">FAQs</a><a class="chip" href="#trouble">Troubleshooting</a><a class="chip" href="#parents">Parents &amp; guardians</a></div>
+  <h2 id="start">Getting started</h2>
+  <div class="steps">
+    <div><div class="step"><div><h4>Create your account</h4><p class="muted" style="margin:0">Use <a href="/signup">Create account</a>. You will need your date of birth, course and institute.</p></div></div></div>
+    <div><div class="step"><div><h4>Open the Level Trail</h4><p class="muted" style="margin:0">Locked levels are greyed out; the level you can play now is highlighted.</p></div></div></div>
+    <div><div class="step"><div><h4>Start a level</h4><p class="muted" style="margin:0">The timer starts when you press Start. Use the question navigator to jump around.</p></div></div></div>
+    <div><div class="step"><div><h4>Submit and review</h4><p class="muted" style="margin:0">See your score, grade and explanations. Your progress page keeps the history.</p></div></div></div>
+  </div>
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>How many questions and how much time does a level have?</summary><p>Levels 1–10 have 15 questions and 15 minutes. Level 11 onward has 30 questions and 30 minutes. Administrators can adjust an individual level; the numbers shown before you start are the ones that apply.</p></details>
+    <details><summary>How do I unlock the next level?</summary><p>Score at or above the pass mark (40% by default). You may retake any available level to improve your result.</p></details>
+    <details><summary>Are the questions in the same order every time?</summary><p>No. Each new attempt shuffles the questions. If you leave a test unfinished, resuming it restores the same order and your saved answers.</p></details>
+    <details><summary>What happens when the timer reaches zero?</summary><p>Your test is submitted automatically. Unanswered questions count as unattempted.</p></details>
+    <details><summary>Will my progress be saved if I close the browser?</summary><p>Yes. Answers are saved on the server as you go, and completed attempts are stored with your account.</p></details>
+    <details><summary>How do I see notifications?</summary><p>Open <strong>Progress</strong> (click your profile icon) and use the <strong>Notifications</strong> button. Unread items are highlighted.</p></details>
+    <details><summary>What do the letter grades mean?</summary><p>A+ is 90% or more, A is 75–89%, B is 60–74%, C is 40–59% and F is below 40%.</p></details>
+  </div>
+  <h2 id="trouble">Troubleshooting</h2>
+  <div class="grid g3">
+    <article class="card"><h3>📄 Page looks unstyled</h3><p class="muted">Refresh the page with Ctrl+F5. If you run the app yourself, keep the <code>static/</code> and <code>templates/</code> folders where they are.</p></article>
+    <article class="card"><h3>🔒 A level won't unlock</h3><p class="muted">The previous level must be cleared at or above its pass mark. Check your last result on the Progress page.</p></article>
+    <article class="card"><h3>⏱️ Timer ran out</h3><p class="muted">The test was submitted automatically. Answer the questions you are sure about first and come back to the rest.</p></article>
+    <article class="card"><h3>📱 Layout looks off on phone</h3><p class="muted">Use an up-to-date mobile browser and refresh. The site is designed for screens from 320&nbsp;px wide.</p></article>
+    <article class="card"><h3>🔑 Can't sign in</h3><p class="muted">Use your e-mail or username. After several wrong attempts wait five minutes. Under-18 accounts only work after parental consent.</p></article>
+    <article class="card"><h3>✉️ Parent didn't get the code</h3><p class="muted">Ask them to check spam. You can resend after 60 seconds or correct the parent's e-mail on the pending page.</p></article>
+  </div>
+  <h2 id="parents">Parents &amp; guardians</h2>
+  <div class="card warm"><p>If a student asked you to approve their account, open the secure link in the e-mail and enter the six-digit code (valid for 5 minutes). You can decline, or withdraw consent later from the link in your confirmation e-mail. Read the <a href="/privacy">Privacy notice</a>.</p></div>
+  <h2>Still need help?</h2>
+  <p>Signed-in students can send feedback from the Feedback page. Administrators can be reached through your institute or training provider.</p>
+</div>
+{% endblock %}

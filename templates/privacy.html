@@ -1,0 +1,12 @@
+{% extends "base_public.html" %}
+{% block title %}Privacy &amp; parental consent · {{ brand }}{% endblock %}
+{% block content %}
+<div class="page narrow doc"><span class="eyebrow">Privacy</span><h1>Privacy notice &amp; parental consent</h1>
+<div class="alert warn"><strong>For the site owner:</strong> this notice describes what the software does. It has <u>not</u> been reviewed by a lawyer and is not a statement of legal compliance. Review it against the Digital Personal Data Protection Act, 2023 and its Rules (including verifiable parental consent) before relying on it.</div>
+<h2>What we collect</h2><ul><li>Account details: name, username, e-mail, date of birth, optional phone, course, institute, a hashed password.</li><li>Learning data: test attempts, scores, level progress, feedback and ratings.</li><li>For students under 18: the parent or guardian's name, relationship, e-mail address, and a record of verification and consent (date, version of the consent text, decision).</li></ul>
+<h2>Why we collect it</h2><p>To provide the practice service, show progress and send notifications about tests. We do not sell personal data. For students under 18 we do not show advertising and do not track or profile behaviour beyond the learning progress shown to the student and administrators.</p>
+<h2>Parental consent process</h2><ol><li>The student registers and gives a parent or guardian's details.</li><li>The guardian receives an e-mail with a secure link and a six-digit code (valid for 5 minutes, usable once, at most 5 attempts).</li><li>The guardian reads this notice and chooses <em>give consent</em> or <em>decline</em>.</li><li>Only after consent is the student's account activated. If consent is declined or the verification window expires, the account stays inactive.</li><li>The guardian can withdraw consent at any time from the link in the confirmation e-mail; the account is then deactivated and flagged for data review or erasure.</li></ol>
+<p class="small muted">An e-mail code proves access to an inbox; it does not by itself prove that the person is an adult or the student's legal guardian. Administrators may enable an additional manual review step.</p>
+<h2>Your rights</h2><p>You (or the guardian of a minor) may ask to access, correct or erase data, or withdraw consent, by contacting the administrator of your institute's {{ brand }} service.</p>
+<h2>Security</h2><p>Passwords are hashed, sessions use secure cookies, verification codes are stored only as hashes, and administrative actions are logged.</p></div>
+{% endblock %}

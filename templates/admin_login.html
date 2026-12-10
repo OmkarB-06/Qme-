@@ -1,0 +1,16 @@
+{% extends "base_auth.html" %}
+{% block title %}Administrator sign-in{% endblock %}
+{% block brand_copy %}<h1>Administrator area</h1><p>Manage learners, levels, tests, notifications, reports and analytics.</p>{% endblock %}
+{% block panel %}
+<div class="auth-card small card">
+  <h2>Administrator sign-in</h2><p class="muted">Authorised administrators only. Admin accounts cannot be self-registered.</p>
+  <div id="msg" class="alert hidden"></div>
+  <form id="admin-login" novalidate>
+    <div class="field"><label for="email">E-mail</label><input id="email" type="email" autocomplete="username" required autofocus></div>
+    <div class="field"><label for="password">Password</label><div class="pw-wrap"><input id="password" type="password" autocomplete="current-password" required><button type="button" class="pw-toggle">Show</button></div></div>
+    <button class="btn primary block lg" id="submit" type="submit">Sign in</button>
+  </form>
+  <p class="switch small"><a href="/login">← Student sign-in</a></p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/admin-login.js') }}"></script>{% endblock %}

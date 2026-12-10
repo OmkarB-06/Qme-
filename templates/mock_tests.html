@@ -1,0 +1,7 @@
+{% extends "base_app.html" %}{% block title %}Mock Tests{% endblock %}
+{% block content %}
+<span class="eyebrow">Mock Tests</span><h1 style="font-size:clamp(1.5rem,3vw,2.1rem)">Mock tests for you</h1>
+<p class="muted">Tests published by your administrators for your course. Each attempt is timed and scored.</p>
+<div id="mocks" class="grid g3"><p class="muted">Loading…</p></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/student-pages.js') }}"></script>{% endblock %}

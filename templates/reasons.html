@@ -1,0 +1,10 @@
+{% extends "base_app.html" %}{% block title %}Your goals{% endblock %}
+{% block content %}
+<div class="narrow" style="max-width:680px;margin:auto"><div class="card">
+<h2>Why are you here?</h2><p class="muted">Pick everything that applies — it helps us understand what to improve.</p>
+<div id="msg" class="alert hidden"></div>
+<form id="reasons-form" novalidate><div id="list" class="stack"></div>
+<div class="field hidden" id="other-box" style="margin-top:14px"><label for="other">Tell us your reason</label><input id="other" maxlength="500"></div>
+<div class="row between" style="margin-top:18px"><a class="btn ghost" href="/dashboard">Skip for now</a><button class="btn primary" id="submit">Continue</button></div></form></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/student-pages.js') }}"></script>{% endblock %}

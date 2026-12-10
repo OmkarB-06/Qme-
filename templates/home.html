@@ -1,0 +1,52 @@
+{% extends "base_public.html" %}
+{% block title %}{{ brand }} (Q me) — Practice that gets you placement-ready{% endblock %}
+{% block content %}
+<section class="hero"><div class="container hero-inner">
+  <div>
+    <span class="eyebrow">Aptitude · Reasoning · Coding</span>
+    <h1>Level up with <span>{{ brand }}</span></h1>
+    <p class="lead">Timed, level-by-level practice in quantitative aptitude, logical reasoning and programming — with instant scoring, answer explanations and a progress record that follows you.</p>
+    <div class="hero-actions">
+      {% if logged_in %}<a class="btn primary lg" href="/dashboard">Continue learning</a>{% else %}<a class="btn primary lg" href="/signup">Create free account</a><a class="btn ghost lg" href="/login">I already have an account</a>{% endif %}
+    </div>
+    <p class="small muted">Students under 18 register with a parent or guardian's verified consent. <a href="/privacy">How it works</a></p>
+  </div>
+  <div class="hero-art" aria-hidden="true" style="padding:18px 0">
+    <div class="preview"><span class="badge warm">Level 12 · 30 questions · 30 min</span>
+      <p class="qtext" style="font-size:1rem;margin-top:12px">Find the next number: 3, 7, 15, 31, ?</p>
+      <div class="opt"><span class="letter">A</span>47</div><div class="opt selected"><span class="letter">B</span>63</div><div class="opt"><span class="letter">C</span>61</div>
+    </div>
+    <span class="float-chip" style="top:-14px;right:24px">⏱ Live timer</span><span class="float-chip" style="bottom:-6px;left:18%;animation-delay:1.2s">📈 Track progress</span>
+  </div>
+</div></section>
+<section class="section"><div class="container">
+  <div class="section-head"><span class="eyebrow">Why Q me</span><h2>Everything you need to practise with purpose</h2></div>
+  <div class="grid g3">
+    <article class="card feature"><div class="ico">🧩</div><h3>Progressive levels</h3><p class="muted">Clear a level to unlock the next. Levels 1–10 have 15 questions in 15 minutes; Level 11 onward has 30 questions in 30 minutes.</p></article>
+    <article class="card feature"><div class="ico">🔀</div><h3>Fresh order every time</h3><p class="muted">Questions are shuffled for every new attempt, and an unfinished test resumes exactly where you left it.</p></article>
+    <article class="card feature"><div class="ico">💡</div><h3>Learn from every answer</h3><p class="muted">See your score, grade and the correct answer with explanations for each question.</p></article>
+    <article class="card feature"><div class="ico">📝</div><h3>Mock tests</h3><p class="muted">Take timed mock tests published for your course and keep a full history of attempts.</p></article>
+    <article class="card feature"><div class="ico">🔔</div><h3>Stay informed</h3><p class="muted">Get notified when new tests go live or when a test's duration or length changes.</p></article>
+    <article class="card feature"><div class="ico">🛡️</div><h3>Built for safety</h3><p class="muted">Parental verification for under-18s, secure sessions and hashed passwords.</p></article>
+  </div>
+</div></section>
+<section class="section alt"><div class="container" style="max-width:820px">
+  <div class="section-head"><span class="eyebrow">How it works</span><h2>From sign-up to placement-ready</h2></div>
+  <div class="steps">
+    <div><div class="step"><div><h4>Create your account</h4><p class="muted" style="margin:0">Add your course and institute. Under 18? A parent or guardian confirms with a one-time code.</p></div></div></div>
+    <div><div class="step"><div><h4>Take a timed level</h4><p class="muted" style="margin:0">Answer on a clean test screen with a countdown and a question navigator.</p></div></div></div>
+    <div><div class="step"><div><h4>Review and improve</h4><p class="muted" style="margin:0">Read the explanations, retake levels and watch your progress grow.</p></div></div></div>
+  </div>
+</div></section>
+<section class="section"><div class="container" style="max-width:820px">
+  <div class="section-head"><h2>Quick answers</h2></div>
+  <div class="faq">
+    <details><summary>Is Question Me free?</summary><p>Creating an account and practising are free in this edition.</p></details>
+    <details><summary>Can I use it on my phone?</summary><p>Yes. The whole site is responsive on phones, tablets and desktops.</p></details>
+    <details><summary>What if I'm under 18?</summary><p>You can register, but your account stays inactive until a parent or guardian verifies their e-mail with a one-time code and gives consent. See <a href="/privacy">Privacy &amp; parental consent</a>.</p></details>
+    <details><summary>Do I need an account to read About and Help?</summary><p>No — <a href="/about">About</a> and <a href="/help">Help</a> are open to everyone.</p></details>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="cta"><h2>Ready to climb the next level?</h2><p>Your next level is one click away.</p>
+  {% if logged_in %}<a class="btn primary lg" href="/trail">Open the Level Trail</a>{% else %}<a class="btn primary lg" href="/signup">Create your account</a>{% endif %}</div></div></section>
+{% endblock %}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token }}">
+<meta name="theme-color" content="#9381FF">
+<title>{% block title %}{{ brand }}{% endblock %} · {{ brand }}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/qme.css') }}">
+</head>
+<body>
+<div class="auth-shell">
+  <aside class="auth-brand">
+    <a class="brand" href="/"><span class="brand-mark" style="background:var(--q-ink);color:#fff">Q me</span><span><span class="brand-name">{{ brand }}</span><br><span class="brand-sub">Aptitude &amp; technical prep</span></span></a>
+    <div>{% block brand_copy %}<h1>Practice smarter. Level up faster.</h1><p>Timed levels, instant feedback and a progress record that stays with you.</p>{% endblock %}</div>
+    <ul><li>🧩 100+ progressive levels</li><li>🔀 Fresh question order every attempt</li><li>🛡️ Parent-verified accounts for under 18</li></ul>
+    <p class="small" style="margin:0"><a href="/about" style="color:var(--q-ink)">About</a> · <a href="/help" style="color:var(--q-ink)">Help</a> · <a href="/privacy" style="color:var(--q-ink)">Privacy</a></p>
+  </aside>
+  <section class="auth-panel">{% block panel %}{% endblock %}</section>
+</div>
+<script src="{{ url_for('static', filename='js/qme.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

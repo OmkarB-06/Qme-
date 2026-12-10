@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token }}">
+<meta name="theme-color" content="#9381FF">
+<title>{% block title %}{{ brand }} (Q me) — Aptitude & technical practice{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/qme.css') }}">
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="{{ brand }} home"><span class="brand-mark">Q me</span><span><span class="brand-name">{{ brand }}</span><br><span class="brand-sub">Aptitude &amp; technical prep</span></span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="nav-collapse">
+      <nav class="nav-links" aria-label="Main">
+        <a href="/">Home</a><a href="/about">About</a><a href="/help">Help</a>
+        {% if logged_in %}<a href="/dashboard">Dashboard</a><a href="/trail">Level Trail</a><a href="/mock-tests">Mock Tests</a>{% endif %}
+      </nav>
+      <div class="nav-actions">
+        {% if logged_in %}<a class="btn primary sm" href="/dashboard">Open my dashboard</a><button class="btn ghost sm" data-logout>Sign out</button>
+        {% else %}<a class="btn ghost sm" href="/login">Sign in</a><a class="btn primary sm" href="/signup">Create account</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><a class="brand" href="/"><span class="brand-mark">Q me</span><span class="brand-name">{{ brand }}</span></a><p class="muted small" style="margin-top:10px;max-width:340px">Structured aptitude, reasoning and coding practice for placements and exams.</p></div>
+    <div class="small"><strong>Explore</strong><br><a href="/about">About</a> · <a href="/help">Help</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy &amp; parental consent</a></div>
+    <div class="small muted">© 2026 {{ brand }} ({{ brand_short }}). All rights reserved.</div>
+  </div>
+</footer>
+<script src="{{ url_for('static', filename='js/qme.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

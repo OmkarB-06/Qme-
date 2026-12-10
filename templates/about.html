@@ -1,0 +1,32 @@
+{% extends "base_public.html" %}
+{% block title %}About {{ brand }} (Q me){% endblock %}
+{% block content %}
+<div class="page doc">
+  <span class="eyebrow">About the project</span>
+  <h1>About {{ brand }}</h1>
+  <p class="lead">{{ brand }} (<strong>{{ brand_short }}</strong>) is an interactive aptitude and technical preparation platform that helps students strengthen problem-solving skills and prepare for placement assessments and technical interviews.</p>
+  <h2>What you get</h2>
+  <div class="grid g3">
+    <article class="card"><h3>🧩 Progressive levels</h3><p class="muted">A sequential trail of levels. A new level unlocks when you clear the previous one (40% or above, unless the administrator has set a different pass mark).</p></article>
+    <article class="card"><h3>⏱️ Timed assessments</h3><p class="muted">Levels 1–10: 15 questions in 15 minutes. Level 11 onward: 30 questions in 30 minutes. The timer runs on the server, so refreshing the page never resets it.</p></article>
+    <article class="card"><h3>🔀 Randomised questions</h3><p class="muted">Every new attempt shuffles the questions. If you leave an unfinished test and return, the same order is restored.</p></article>
+    <article class="card"><h3>🧠 Practice categories</h3><p class="muted">Quantitative aptitude, logical reasoning, programming, web development and database concepts.</p></article>
+    <article class="card"><h3>📊 Evaluation</h3><p class="muted">After submission you see correct, incorrect and unanswered counts, percentage, grade and an explained answer review.</p></article>
+    <article class="card"><h3>🔔 Notifications &amp; mock tests</h3><p class="muted">Administrators publish mock tests for relevant courses and you are notified of new or changed tests.</p></article>
+  </div>
+  <h2>Platform workflow</h2>
+  <div class="steps">
+    <div><div class="step"><div><h4>Create an account or sign in</h4><p class="muted" style="margin:0">Students under 18 need parent or guardian verification before the account is activated.</p></div></div></div>
+    <div><div class="step"><div><h4>Pick an available level</h4><p class="muted" style="margin:0">Open the Level Trail and start the next level you are allowed to attempt.</p></div></div></div>
+    <div><div class="step"><div><h4>Complete the assessment</h4><p class="muted" style="margin:0">Use the navigator to move between questions; submit before the timer ends or it submits automatically.</p></div></div></div>
+    <div><div class="step"><div><h4>Review and track progress</h4><p class="muted" style="margin:0">Your history, level completion and performance are saved to your account on the server.</p></div></div></div>
+  </div>
+  <h2>Core team</h2>
+  <div class="grid g4 people">
+    <div class="card person"><div class="avatar">OB</div><h3>Omkar Bhilare</h3><p class="muted small">Project Lead / Full-Stack Developer</p></div>
+    <div class="card person"><div class="avatar">KB</div><h3>Katyayanee Bura</h3><p class="muted small">UI / UX Designer</p></div>
+    <div class="card person"><div class="avatar">SG</div><h3>Siddhi Ghotawade</h3><p class="muted small">Question Bank &amp; Content Curator</p></div>
+    <div class="card person"><div class="avatar">SS</div><h3>Shreya Shirke</h3><p class="muted small">QA &amp; Testing</p></div>
+  </div>
+</div>
+{% endblock %}

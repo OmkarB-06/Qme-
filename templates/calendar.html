@@ -1,0 +1,8 @@
+{% extends "base_app.html" %}{% block title %}Calendar{% endblock %}
+{% block content %}
+<div class="row between"><div><span class="eyebrow">Calendar</span><h1 style="margin:0;font-size:clamp(1.5rem,3vw,2.1rem)">Activity calendar</h1></div>
+<div class="row"><button class="btn ghost sm" id="prev">←</button><strong id="month" style="min-width:150px;text-align:center"></strong><button class="btn ghost sm" id="next">→</button></div></div>
+<div class="grid g2" style="margin-top:16px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)"><section class="card"><div class="heat" id="grid"></div><div class="legend"><span><i style="background:var(--q-lavender)"></i>1 test</span><span><i style="background:var(--q-primary)"></i>2 tests</span><span><i style="background:var(--q-strong)"></i>3+ tests</span></div></section>
+<section class="card"><h3 id="day-title">Select a day</h3><div id="day-list" class="muted">Tap a highlighted day to see its tests.</div></section></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/calendar.js') }}"></script>{% endblock %}

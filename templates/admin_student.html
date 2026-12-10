@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="csrf-token" content="{{ csrf_token }}">
+<title>Member profile · Admin · {{ brand }}</title><link rel="stylesheet" href="{{ url_for('static', filename='css/qme.css') }}">
+</head>
+<body>
+<header class="app-header"><div class="header-inner"><a class="brand" href="/admin"><span class="brand-mark">Q me</span><span class="brand-name">{{ brand }} · Admin</span></a><a class="btn ghost sm" href="/admin#users">← Back to members</a></div></header>
+<main class="page" id="root" data-user-id="{{ user_id }}"><p class="muted">Loading member…</p></main>
+<script src="{{ url_for('static', filename='js/qme.js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin-student.js') }}"></script>
+</body>
+</html>

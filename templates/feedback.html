@@ -1,0 +1,88 @@
+{% extends "base_app.html" %}{% block title %}Feedback{% endblock %}
+{% block content %}
+<div class="fb-wrap" data-back="{{ back_url }}">
+  <a class="back-link" id="back-top" href="{{ back_url or '/dashboard' }}">← Back</a>
+
+  {% if already %}
+  <div class="card fb-card thanks" id="already">
+    <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M15 27l8 8 15-17"/></svg>
+    <h2>You've already shared your feedback</h2><p class="muted">Thank you — it helps us improve Question Me.</p>
+    <a class="btn primary" id="back-btn" href="{{ back_url or '/dashboard' }}">Go back</a>
+  </div>
+  {% else %}
+  <div class="card fb-card" id="fb-card">
+    <span class="eyebrow">Feedback</span>
+    <h1 class="fb-title">How is <span>Question Me</span> working for you?</h1>
+    <p class="muted" style="margin-bottom:14px">10 quick questions · about 2 minutes · only question 1 is required.</p>
+    <div class="fb-progress" aria-hidden="true"><i id="fb-bar"></i></div>
+    <p class="small muted" id="fb-count" style="margin:6px 0 16px" aria-live="polite">0 of 10 answered</p>
+    <div id="msg" class="alert hidden"></div>
+
+    <form id="fb-form" novalidate>
+      <section class="fb-q" style="--i:0" data-q="rating">
+        <div class="q-head"><span class="q-title"><span class="q-num">1</span> How was your overall experience? <span class="req">*</span></span><span class="type-tag">Rating · faces</span></div>
+        <div class="faces" role="radiogroup" aria-label="Overall experience">
+          <button type="button" class="face" role="radio" aria-checked="false" data-n="1" data-label="Poor" aria-label="Poor, 1 of 5">😞</button>
+          <button type="button" class="face" role="radio" aria-checked="false" data-n="2" data-label="Fair" aria-label="Fair, 2 of 5">😕</button>
+          <button type="button" class="face" role="radio" aria-checked="false" data-n="3" data-label="Okay" aria-label="Okay, 3 of 5">😐</button>
+          <button type="button" class="face" role="radio" aria-checked="false" data-n="4" data-label="Good" aria-label="Good, 4 of 5">🙂</button>
+          <button type="button" class="face" role="radio" aria-checked="false" data-n="5" data-label="Excellent" aria-label="Excellent, 5 of 5">😍</button>
+        </div><p class="face-label" id="face-label" aria-live="polite"></p>
+      </section>
+
+      <section class="fb-q" style="--i:1" data-q="ease">
+        <div class="q-head"><span class="q-title"><span class="q-num">2</span> Was the website easy to navigate?</span><span class="type-tag">Rating · stars</span></div>
+        <div class="row stars-input" data-key="ease"></div>
+      </section>
+
+      <section class="fb-q" style="--i:2" data-q="question_quality">
+        <div class="q-head"><span class="q-title"><span class="q-num">3</span> How clear and good were the questions?</span><span class="type-tag">Rating · stars</span></div>
+        <div class="row stars-input" data-key="question_quality"></div>
+      </section>
+
+      <section class="fb-q" style="--i:3" data-q="time_limit">
+        <div class="q-head"><span class="q-title"><span class="q-num">4</span> Was the time limit fair?</span><span class="type-tag">Choose one</span></div>
+        <div class="chips choice" data-key="time_limit"><button type="button" class="chip" data-v="too_short">⏱ Too short</button><button type="button" class="chip" data-v="about_right">✅ About right</button><button type="button" class="chip" data-v="too_long">🐢 Too long</button></div>
+      </section>
+
+      <section class="fb-q" style="--i:4" data-q="features">
+        <div class="q-head"><span class="q-title"><span class="q-num">5</span> Which features did you use?</span><span class="type-tag">Select all that apply</span></div>
+        <div class="chips" id="features">{% for f in ["Level Trail","Mock Tests","Progress","Notifications","Calendar"] %}<button type="button" class="chip" data-f="{{ f }}" aria-pressed="false">{{ f }}</button>{% endfor %}</div>
+      </section>
+
+      <section class="fb-q" style="--i:5" data-q="recommend">
+        <div class="q-head"><span class="q-title"><span class="q-num">6</span> How likely are you to recommend Question Me to a friend?</span><span class="type-tag">Scale · 0–10</span></div>
+        <div class="scale" id="recommend" role="radiogroup" aria-label="Recommendation from 0 to 10">{% for n in range(0, 11) %}<button type="button" class="chip" role="radio" aria-checked="false" data-n="{{ n }}">{{ n }}</button>{% endfor %}</div>
+        <div class="scale-ends small muted"><span>Not likely</span><span>Very likely</span></div>
+      </section>
+
+      <section class="fb-q" style="--i:6" data-q="liked">
+        <div class="q-head"><label class="q-title" for="liked"><span class="q-num">7</span> What did you like most?</label><span class="type-tag">Write</span></div>
+        <textarea id="liked" maxlength="1000" placeholder="e.g. the timer, explanations, clean design…"></textarea><span class="counter small muted" data-for="liked">0 / 1000</span>
+      </section>
+      <section class="fb-q" style="--i:7" data-q="problems">
+        <div class="q-head"><label class="q-title" for="problems"><span class="q-num">8</span> Did you face any problems or errors?</label><span class="type-tag">Write</span></div>
+        <textarea id="problems" maxlength="1000" placeholder="Tell us what went wrong, and on which page."></textarea><span class="counter small muted" data-for="problems">0 / 1000</span>
+      </section>
+      <section class="fb-q" style="--i:8" data-q="suggestions">
+        <div class="q-head"><label class="q-title" for="suggestions"><span class="q-num">9</span> What should we add or improve?</label><span class="type-tag">Write</span></div>
+        <textarea id="suggestions" maxlength="1000" placeholder="New levels, topics, features…"></textarea><span class="counter small muted" data-for="suggestions">0 / 1000</span>
+      </section>
+      <section class="fb-q" style="--i:9" data-q="comments">
+        <div class="q-head"><label class="q-title" for="comments"><span class="q-num">10</span> Anything else you'd like to tell us?</label><span class="type-tag">Write</span></div>
+        <textarea id="comments" maxlength="1000"></textarea><span class="counter small muted" data-for="comments">0 / 1000</span>
+      </section>
+
+      <div class="row between fb-actions"><a class="btn ghost" id="skip" href="{{ back_url or '/dashboard' }}">Skip &amp; go back</a><button class="btn primary lg" id="submit" type="submit">Send feedback</button></div>
+    </form>
+  </div>
+
+  <div class="card fb-card thanks hidden" id="thanks" role="status">
+    <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M15 27l8 8 15-17"/></svg>
+    <h2>Thank you!</h2><p class="muted">Your feedback was sent. Taking you back…</p>
+    <a class="btn primary" id="back-now" href="{{ back_url or '/dashboard' }}">Go back now</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/feedback.js') }}"></script>{% endblock %}

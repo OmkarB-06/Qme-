@@ -1,0 +1,60 @@
+{% extends "base_auth.html" %}
+{% block title %}Create your account{% endblock %}
+{% block brand_copy %}<h1>Create your {{ brand }} account</h1><p>It takes about two minutes. Students under 18 will need a parent or guardian to confirm by e-mail.</p>{% endblock %}
+{% block panel %}
+<div class="auth-card card">
+  <h2>Create Your Account</h2><p class="muted">Fields marked <span style="color:var(--q-danger)">*</span> are required.</p>
+  <div id="msg" class="alert hidden"></div>
+  {% if not mail_ready %}<div class="alert warn">Parental-verification e-mail is not configured on this server, so students under 18 cannot register yet.</div>{% endif %}
+  <form id="signup-form" novalidate>
+    <div class="form-grid">
+      <div class="field wide"><label for="name">Full name <span class="req">*</span></label><input id="name" autocomplete="name" maxlength="80" required><span class="error-text"></span></div>
+      <div class="field"><label for="username">Username <span class="req">*</span></label><input id="username" autocomplete="username" maxlength="30" placeholder="e.g. riya.sharma" required><span class="hint" id="username-hint">3–30 letters, numbers, dots or underscores.</span><span class="error-text"></span></div>
+      <div class="field"><label for="email">E-mail <span class="req">*</span></label><input id="email" type="email" autocomplete="email" maxlength="254" required><span class="error-text"></span></div>
+      <div class="field"><label for="password">Password <span class="req">*</span></label><div class="pw-wrap"><input id="password" type="password" autocomplete="new-password" maxlength="128" required><button type="button" class="pw-toggle" aria-label="Show password">Show</button></div><div class="strength" aria-hidden="true"><i id="strength"></i></div><span class="hint">At least 10 characters. Avoid common passwords.</span><span class="error-text"></span></div>
+      <div class="field"><label for="confirm">Confirm password <span class="req">*</span></label><input id="confirm" type="password" autocomplete="new-password" maxlength="128" required><span class="error-text"></span></div>
+      <div class="field"><label for="dob">Date of birth <span class="req">*</span></label><input id="dob" type="date" autocomplete="bday" required><span class="hint" id="age-hint"></span><span class="error-text"></span></div>
+      <div class="field"><label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel" maxlength="20"><span class="error-text"></span></div>
+      <div class="field">
+        <label for="course">Course <span class="req">*</span></label>
+        <select id="course" required>
+          <option value="">Select course</option>
+        </select>
+        <div id="other-course-wrap" class="hidden">
+          <input id="other_course" type="text" maxlength="100"
+                 placeholder="Enter your course name" autocomplete="off">
+          <button type="button" class="link-btn" id="course-list-btn">Choose from the list</button>
+        </div>
+        <span class="error-text"></span>
+      </div>
+      <div class="field">
+        <label for="category">Category <span class="req">*</span></label>
+        <select id="category" required>
+          <option value="">Select category</option>
+        </select>
+        <div id="other-category-wrap" class="hidden">
+          <input id="other_category" type="text" maxlength="100"
+                 placeholder="Enter your category" autocomplete="off">
+          <button type="button" class="link-btn" id="category-list-btn">Choose from the list</button>
+        </div>
+        <span class="error-text"></span>
+      </div>
+      <div class="field"><label for="institute_type">Institute type <span class="req">*</span></label><select id="institute_type" required disabled><option value="">Choose a category first</option></select><span class="error-text"></span></div>
+      <div class="field"><label for="institute">Institute name <span class="req">*</span></label><input id="institute" maxlength="160" required><span class="error-text"></span></div>
+    </div>
+    <fieldset id="guardian-box" class="hidden"><legend>Parent or guardian (required under 18)</legend>
+      <p class="small" style="margin-top:0">Your account will stay <strong>inactive</strong> until your parent or guardian verifies their e-mail with a one-time code and gives consent.</p>
+      <div class="form-grid">
+        <div class="field"><label for="guardian_name">Guardian's full name <span class="req">*</span></label><input id="guardian_name" maxlength="80"><span class="error-text"></span></div>
+        <div class="field"><label for="guardian_relationship">Relationship <span class="req">*</span></label><select id="guardian_relationship"><option value="">Select</option>{% for r in relationships %}<option>{{ r }}</option>{% endfor %}</select><span class="error-text"></span></div>
+        <div class="field wide"><label for="guardian_email">Guardian's e-mail <span class="req">*</span></label><input id="guardian_email" type="email" maxlength="254"><span class="error-text"></span></div>
+      </div>
+    </fieldset>
+    <div class="field"><label class="check"><input type="checkbox" id="terms"><span>I agree to the <a href="/terms" target="_blank" rel="noopener">Terms</a> and have read the <a href="/privacy" target="_blank" rel="noopener">Privacy notice.</a></span></label><span class="error-text"></span></div>
+    <button class="btn primary block lg" id="submit" type="submit">Create account</button>
+  </form>
+  <p class="switch">Already registered? <a href="/login"><strong>Sign in</strong></a></p>
+</div>
+<script type="application/json" id="opts">{{ {"courses": options_courses, "types": options_types}|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/auth.js') }}"></script>{% endblock %}
